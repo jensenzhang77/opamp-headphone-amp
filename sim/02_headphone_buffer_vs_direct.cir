@@ -1,0 +1,77 @@
+* Lab 2: High-Volume 32-Ohm Headphone Drive — Direct Op-Amp vs. Op-Amp + Class-AB Buffer
+* Why this experiment matters:
+*   Target output = 1.6 Vpk into 32 Ohm (~40 mW RMS, peak current = 50 mA).
+*   A typical audio op-amp current-limits around ~32 mA -> DIRECT drive clips & distorts!
+*   Putting a complementary Class-AB BJT emitter-follower inside the op-amp feedback loop
+*   slashes op-amp load current by ~BF (~100x) -> BUFFERED drive stays clean & undistorted!
+*
+* Split supply +/-6V (equivalent swing to 12V single-supply around 6V virtual ground)
+* so both waveforms center cleanly around 0V for side-by-side comparison.
+
+.subckt OPAMP_AUDIO in_p in_n vcc vee out
+Rin in_p in_n 1Meg
+G1 0 mid in_p in_n 1e-3
+Rp mid 0 100Meg
+Cp mid 0 15.915p
+Vhead_p vcc clamp_hi 2.2
+Vhead_n clamp_lo vee 2.2
+Dclamp_hi mid clamp_hi DCLAMP
+Dclamp_lo clamp_lo mid DCLAMP
+Bout 0 out I = 0.032 * tanh((v(mid) - v(out)) / (0.032 * 20))
+.model DCLAMP D(Is=1e-14 N=1 Rs=10)
+.ends OPAMP_AUDIO
+
+.model Q_NPN NPN(IS=1e-13 BF=150 VAF=80 IKF=0.5 RB=2 RC=0.5 RE=0.1 CJE=20p CJC=10p TF=0.5n)
+.model Q_PNP PNP(IS=1e-13 BF=150 VAF=80 IKF=0.5 RB=2 RC=0.5 RE=0.1 CJE=20p CJC=10p TF=0.5n)
+.model D1N4148 D(IS=2.52e-9 RS=0.568 N=1.752 CJO=4p TT=20n)
+
+* --- Split +/-6V Rails (same 12V total span as Lab 1) ---
+Vp vcc 0 DC 6
+Vn 0 vee DC 6
+
+* --- High-Volume Audio Input: 1 kHz, 300 mVpk -> Target Vout = 5.7 * 0.30 = 1.71 Vpk (53.4 mApk into 32 Ohm) ---
+Vin in_sig 0 DC 0 AC 1 SIN(0 0.30 1k)
+
+* ============================================================================
+* BRANCH A: Direct Op-Amp Driving 32-Ohm Headphone (Hits ~32mA Current Limit!)
+* ============================================================================
+Xamp_dir in_sig fb_dir vcc vee vout_direct OPAMP_AUDIO
+Rf_dir vout_direct fb_dir 47k
+Rg_dir fb_dir 0 10k
+Rhp_dir vout_direct 0 32
+
+* ============================================================================
+* BRANCH B: Op-Amp + Class-AB Complementary Buffer Inside Global Feedback Loop
+* ============================================================================
+Xamp_buf in_sig fb_buf vcc vee op_drive OPAMP_AUDIO
+Rf_buf vout_buf fb_buf 47k
+Rg_buf fb_buf 0 10k
+
+* Class-AB diode bias (Try shorting D1 & D2 to observe crossover distortion!)
+Rbias_p vcc base_p 1k
+D1 base_p op_drive D1N4148
+D2 op_drive base_n D1N4148
+Rbias_n base_n vee 1k
+
+* Complementary small-power push-pull emitter followers + 1 Ohm emitter stability resistors
+Q1 vcc base_p em_p Q_NPN
+Re1 em_p vout_buf 1.0
+Q2 vee base_n em_n Q_PNP
+Re2 em_n vout_buf 1.0
+
+Rhp_buf vout_buf 0 32
+
+* --- Analyses ---
+.save all
+.op
+.ac dec 50 10 10Meg
+.tran 5u 5m 1m
+
+.meas ac gain_direct_1k_mag FIND mag(v(vout_direct)) AT=1k
+.meas ac gain_buf_1k_mag FIND mag(v(vout_buf)) AT=1k
+.meas tran vout_direct_pp PP v(vout_direct) FROM=1m TO=5m
+.meas tran vout_buf_pp PP v(vout_buf) FROM=1m TO=5m
+.meas tran vout_direct_pk MAX v(vout_direct) FROM=1m TO=5m
+.meas tran vout_buf_pk MAX v(vout_buf) FROM=1m TO=5m
+
+.end

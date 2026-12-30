@@ -1,0 +1,133 @@
+* V1 Production Schematic Verification: 32-Ohm Stereo Desktop Headphone Amplifier
+* Architecture:
+*   - Power: 12V DC barrel -> SS34 reverse protection -> 4.7 Ohm / 220uF RC filter
+*   - Virtual Ground: 10k/10k + 100uF divider -> Dual buffered VREF_L & VREF_R (U2A/U2B NE5532)
+*   - Signal Path (Left shown in High Gain 5.7x, Right shown in Low Gain 1.96x simultaneously!):
+*       10k Pot -> 10uF + 100k bias -> 1k/220pF RF filter -> NE5532 (U1A/U1B)
+*       + Fail-Safe Gain Switch (47k base || optional 12k shunt) + 15pF stability cap
+*       + Class-AB Complementary Buffer (SS8050/SS8550 + 2x 1N4148W + 2.2 Ohm ballast)
+*       + 470uF Output Coupling Cap + 100k Anti-Pop Bleeder -> 32-Ohm Headphones
+
+* --- Behavioral Audio Op-Amp Macromodel (NE5532-class: Aol=100dB, GBW=10MHz, Imax~32mA) ---
+.subckt NE5532_SECT in_p in_n vcc vee out
+Rin in_p in_n 300k
+G1 0 mid in_p in_n 1e-3
+Rp mid 0 100Meg
+Cp mid 0 15.915p
+Ehead_p vcc clamp_hi vcc vee 0.18
+Ehead_n clamp_lo vee vcc vee 0.18
+Dclamp_hi mid clamp_hi DCLAMP
+Dclamp_lo clamp_lo mid DCLAMP
+Bout 0 out I = 0.032 * tanh((v(mid) - v(out)) / (0.032 * 20))
+.model DCLAMP D(Is=1e-14 N=1 Rs=10)
+.ends NE5532_SECT
+
+* --- Discrete Semiconductor Models ---
+.model SS34 D(IS=2.5e-5 RS=0.05 N=1.05 CJO=180p BV=40)
+.model D1N4148W D(IS=2.52e-9 RS=0.568 N=1.752 CJO=4p TT=20n)
+.model Q_SS8050 NPN(IS=2.0e-13 BF=180 VAF=80 IKF=0.8 RB=2 RC=0.4 RE=0.1 CJE=25p CJC=12p TF=0.6n)
+.model Q_SS8550 PNP(IS=2.0e-13 BF=180 VAF=80 IKF=0.8 RB=2 RC=0.4 RE=0.1 CJE=25p CJC=12p TF=0.6n)
+
+* ============================================================================
+* 1. POWER INPUT, REVERSE PROTECTION & SPLIT CLEAN/POWER AUDIO RAILS
+*    - V_PROT: stiff high-current rail for Class-AB collectors (Q1/Q2)
+*    - VCC_CLEAN: 47 Ohm + 470uF RC-filtered quiet rail (fc = 7.2 Hz) for op-amps & Vref
+*    Include 100 mVpk @ 100 Hz ripple on 12V wall adapter to test real PSRR!
+* ============================================================================
+V_dc vin_dc 0 DC 12 SIN(12 0.1 100)
+D_rev vin_dc v_prot SS34
+C_bulk1 v_prot 0 470u IC=11.6
+C_dec1 v_prot 0 100n
+R_filt v_prot vcc 47
+C_bulk2 vcc 0 470u IC=11.1
+C_dec_u1 vcc 0 100n
+C_dec_u2 vcc 0 100n
+
+* Power LED indicator (~5 mA green LED from v_prot)
+R_led v_prot led_a 1.8k
+D_led led_a 0 D1N4148W
+
+* ============================================================================
+* 2. DUAL BUFFERED VIRTUAL GROUND (U2A -> VREF_L, U2B -> VREF_R)
+* ============================================================================
+R_vg1 vcc vref_raw 10k
+R_vg2 vref_raw 0 10k
+C_vg vref_raw 0 100u IC=5.7
+X_u2a vref_raw vref_l vcc 0 vref_l NE5532_SECT
+X_u2b vref_raw vref_r vcc 0 vref_r NE5532_SECT
+
+* ============================================================================
+* 3. LEFT CHANNEL — HIGH GAIN MODE (SW OPEN: Rf = 47k, Av = 5.70x / 15.1 dB)
+*    Input = 250 mVpk @ 1 kHz -> Target Vout_L ~ 1.42 Vpk (~31.5 mW @ 32 Ohm)
+* ============================================================================
+Vin_L in_l 0 DC 0 AC 1 SIN(0 0.25 1k)
+* Volume pot modeled at max setting (10k to GND)
+R_pot_L in_l 0 10k
+Cin_L in_l in_bias_l 10u IC=5.7
+Rin_bias_L in_bias_l vref_l 100k
+R_rf_L in_bias_l inp_l 1k
+C_rf_L inp_l vref_l 220p
+
+X_u1a inp_l fb_l vcc 0 drive_l NE5532_SECT
+Rf_base_L buf_l fb_l 47k
+C_comp_L buf_l fb_l 15p
+Rg_L fb_l cg_l 10k
+Cg_L cg_l vref_l 22u IC=0
+
+* Class-AB output buffer (Left) — collectors on stiff V_PROT, bias on quiet VCC
+Rbp_L vcc bp_l 1k
+D1_L bp_l drive_l D1N4148W
+D2_L drive_l bn_l D1N4148W
+Rbn_L bn_l 0 1k
+Q1_L v_prot bp_l emp_l Q_SS8050
+Re1_L emp_l buf_l 2.2
+Q2_L 0 bn_l emn_l Q_SS8550
+Re2_L emn_l buf_l 2.2
+
+* Output coupling + isolation + anti-pop bleeder -> 32-Ohm Headphone Left
+Cout_L buf_l hp_iso_l 470u IC=5.7
+Riso_L hp_iso_l vout_l 1.0
+Rbleed_L vout_l 0 100k
+Rhp_L vout_l 0 32
+
+* ============================================================================
+* 4. RIGHT CHANNEL — LOW GAIN MODE (SW CLOSED: Rf = 47k || 12k = 9.56k, Av = 1.96x / 5.8 dB)
+*    Input = 500 mVpk @ 1 kHz -> Target Vout_R ~ 0.98 Vpk (~15 mW @ 32 Ohm)
+* ============================================================================
+Vin_R in_r 0 DC 0 AC 1 SIN(0 0.50 1k)
+R_pot_R in_r 0 10k
+Cin_R in_r in_bias_r 10u IC=5.7
+Rin_bias_R in_bias_r vref_r 100k
+R_rf_R in_bias_r inp_r 1k
+C_rf_R inp_r vref_r 220p
+
+X_u1b inp_r fb_r vcc 0 drive_r NE5532_SECT
+Rf_base_R buf_r fb_r 47k
+Rf_shunt_R buf_r fb_r 12k
+C_comp_R buf_r fb_r 15p
+Rg_R fb_r cg_r 10k
+Cg_R cg_r vref_r 22u IC=0
+
+* Class-AB output buffer (Right) — collectors on stiff V_PROT, bias on quiet VCC
+Rbp_R vcc bp_r 1k
+D1_R bp_r drive_r D1N4148W
+D2_R drive_r bn_r D1N4148W
+Rbn_R bn_r 0 1k
+Q1_R v_prot bp_r emp_r Q_SS8050
+Re1_R emp_r buf_r 2.2
+Q2_R 0 bn_r emn_r Q_SS8550
+Re2_R emn_r buf_r 2.2
+
+* Output coupling + isolation + anti-pop bleeder -> 32-Ohm Headphone Right
+Cout_R buf_r hp_iso_r 470u IC=5.7
+Riso_R hp_iso_r vout_r 1.0
+Rbleed_R vout_r 0 100k
+Rhp_R vout_r 0 32
+
+* --- Analyses ---
+.save all
+.op
+.ac dec 50 1 10Meg
+.tran 5u 25m 15m
+
+.end

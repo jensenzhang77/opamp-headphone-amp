@@ -1,0 +1,8109 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1405be05-9941-5511-8b12-5a4643802249")
+	(paper "A3")
+	(title_block
+		(title "32-Ohm Stereo Desktop Headphone Amplifier (V1)")
+		(date "2026-12-28")
+		(rev "1.0")
+		(company "EE Sophomore Open-Source Hardware")
+		(comment 1 "NE5532 + SS8050/SS8550 Class-AB | 12V Split Rail")
+		(comment 2 "Ngspice 47: 14.85/5.56 dB | 10Hz-200kHz | 0.005% THD")
+	)
+	(lib_symbols
+		(symbol "Amplifier_Operational:NE5532"
+		(pin_names
+			(offset 0.127)
+		)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NE5532"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ne5532.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Low-Noise Operational Amplifiers, DIP-8/SOIC-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual opamp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(embedded_fonts no)
+	
+		(symbol "NE5532_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "NE5532_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "NE5532_3_1"
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+		(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Device:R_Potentiometer_Dual"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "RV"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer_Dual"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 6.35 -1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 6.35 -1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual potentiometer"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "pot_dual"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r1A 2=wA 3=r0A 4=r1B 5=wB 6=r0B"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "Rtot=1 wpos=0.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resistor variable"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Potentiometer*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_Potentiometer_Dual_0_1"
+			(rectangle
+				(start -8.89 -1.524)
+				(end -3.81 -3.556)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 0) (xy -6.35 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 0) (xy -6.35 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 0) (xy -5.842 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 -1.397) (xy -6.858 -0.254) (xy -5.842 -0.254) (xy -6.35 -1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.588 0.508) (xy -5.08 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 0.508) (xy -4.064 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.556 0.508) (xy -3.048 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 0.508) (xy -2.032 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy -1.016 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 0.508) (xy 0 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 0.508) (xy 1.016 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 2.032 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0.508) (xy 3.048 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.556 0.508) (xy 4.064 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -1.524)
+				(end 8.89 -3.556)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.572 0.508) (xy 5.08 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.588 0.508) (xy 6.096 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 0) (xy 6.35 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 0) (xy 6.35 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 -1.397) (xy 5.842 -0.254) (xy 6.858 -0.254) (xy 6.35 -1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.604 0.508) (xy 6.858 0.508) (xy 6.35 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Potentiometer_Dual_1_1"
+			(pin passive line
+				(at -10.16 -2.54 0)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 2.54 270)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -2.54 180)
+				(length 1.27)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -2.54 0)
+				(length 1.27)
+				(name "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 6.35 2.54 270)
+				(length 2.54)
+				(name "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -2.54 180)
+				(length 1.27)
+				(name "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Transistor_BJT:Q_NPN_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Transistor_BJT:Q_PNP_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_PNP_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PNP transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_PNP_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "Q_PNP_BEC_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Connector:Barrel_Jack_Switch"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Barrel_Jack_Switch"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1.27 -1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC Barrel Jack with an internal switch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "DC power barrel jack connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "BarrelJack*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_0_1"
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -2.54) (xy -2.54 -2.54) (xy -1.27 -1.27) (xy 0 -2.54) (xy 2.54 -2.54) (xy 5.08 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -2.286) (xy 1.905 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.683 3.175)
+				(end -3.302 1.905)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 1.27 0) (xy 1.27 -2.286) (xy 0.635 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_1_1"
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Connector_Audio:AudioJack3"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Jack*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AudioJack3_0_1"
+			(rectangle
+				(start -5.08 -5.08)
+				(end -6.35 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 3.81)
+				(end -5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AudioJack3_1_1"
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "R"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "T"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Switch:SW_DPDT_x2"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPDT_x2"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, dual pole double throw, separate symbols"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch dual-pole double-throw DPDT spdt ON-ON"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SW*DPDT*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_DPDT_x2_0_0"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 -2.54)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_DPDT_x2_0_1"
+			(rectangle
+				(start -3.175 3.81)
+				(end 3.175 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 0.254) (xy 1.5748 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 2.54)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_DPDT_x2_1_1"
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "SW_DPDT_x2_2_1"
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Mechanical:MountingHole_Pad"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_1_1"
+			(pin input line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+12V"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+12V_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+12V_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:VCC"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "VCC_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "VCC_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(rectangle (start 15.2400 15.2400) (end 165.1000 106.6800)
+		(stroke (width 0.25) (type dash) (color 70 110 170 1))
+		(fill (type none))
+		(uuid "feaddcfa-e386-59d8-a117-1397eff5a19e")
+	)
+	(text "1. POWER INPUT (12V DC) & SPLIT CLEAN/POWER RAILS" (exclude_from_sim no)
+		(at 17.7800 19.0500 0)
+		(effects (font (size 2.0 2.0) bold) (justify left))
+		(uuid "d0e52ade-04f4-578a-8b7c-747b6aa78e29")
+	)
+	(symbol
+		(lib_id "Connector:Barrel_Jack_Switch")
+		(at 25.4000 48.2600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "642a0296-12e2-5162-a065-13d2f04e6a20")
+		(property "Reference" "J1"
+			(at 20.3200 40.6400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "DC5521_12V"
+			(at 20.3200 55.8800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
+			(at 25.4000 48.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 25.4000 48.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "4a886e0a-12d8-56e8-92f2-8047b80f8bf5"))
+		(pin "2" (uuid "a1d8ee82-3b16-5fe5-8e3a-aac704b40a13"))
+		(pin "3" (uuid "f451d8eb-9fa5-525a-b302-bb86dd7247e5"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 48.2600 45.7200 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "830402be-adcb-5a3c-8d6c-e588670dc1c1")
+		(property "Reference" "D1"
+			(at 48.2600 41.9100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SS34"
+			(at 48.2600 49.5300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 48.2600 45.7200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 48.2600 45.7200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "905e7e4a-df67-5ac2-aa84-c6b09c292776"))
+		(pin "2" (uuid "6ef878ef-70c7-5c53-82ef-f15f8c78187f"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 33.0200 45.7200) (xy 44.4500 45.7200))
+		(stroke (width 0) (type default))
+		(uuid "bf6828f1-3c68-5ea0-897e-cc906be4e55d")
+	)
+	(wire (pts (xy 33.0200 50.8000) (xy 38.1000 50.8000))
+		(stroke (width 0) (type default))
+		(uuid "c4cd9bb3-5771-5ab4-9f35-52e584192c42")
+	)
+	(wire (pts (xy 38.1000 50.8000) (xy 38.1000 58.4200))
+		(stroke (width 0) (type default))
+		(uuid "193d04de-004a-5af1-a54d-31bd1498c3b5")
+	)
+	(wire (pts (xy 33.0200 48.2600) (xy 38.1000 48.2600))
+		(stroke (width 0) (type default))
+		(uuid "37ac74df-b334-5d45-8b7a-b21bd102ffb7")
+	)
+	(wire (pts (xy 38.1000 48.2600) (xy 38.1000 58.4200))
+		(stroke (width 0) (type default))
+		(uuid "7685584c-c1c9-5300-8892-bba1c2255976")
+	)
+	(junction (at 38.1000 50.8000) (diameter 0) (color 0 0 0 0)
+		(uuid "862ebf11-e928-5f96-a7a0-6a293fca8a68")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1000 58.4200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9673834f-b0bb-5fd1-84cb-511329bb2d28")
+		(property "Reference" "#PWR001"
+			(at 38.1000 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 38.1000 60.9600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 38.1000 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 38.1000 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f6d87d18-2d78-58a5-8c80-583ae80825cd"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 30.4800 58.4200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ec9790c9-10c4-5efd-a1a9-8d6556a7cf02")
+		(property "Reference" "#FLG002"
+			(at 30.4800 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 30.4800 54.9200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 30.4800 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 30.4800 58.4200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1d38e185-0b0f-5147-9c32-cb0f9907f86e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#FLG002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 30.4800 58.4200) (xy 38.1000 58.4200))
+		(stroke (width 0) (type default))
+		(uuid "bd407026-2743-551c-b1d3-bc9ecc7972bb")
+	)
+	(junction (at 38.1000 58.4200) (diameter 0) (color 0 0 0 0)
+		(uuid "f25dd51a-5cae-5afe-9f90-808d104b70a0")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 96.5200 45.7200 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "49aef2ef-b1c7-5c8c-8f41-c52ba6d35700")
+		(property "Reference" "R1"
+			(at 96.5200 41.9100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "47R"
+			(at 96.5200 49.5300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 96.5200 45.7200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 96.5200 45.7200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "40ab9e7c-f2ba-5e5f-a15e-23ff9fe178b9"))
+		(pin "2" (uuid "237aa90e-cd6a-5a03-aa9f-94cc7746bfde"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 52.0700 45.7200) (xy 92.7100 45.7200))
+		(stroke (width 0) (type default))
+		(uuid "1a2d9061-2b09-5130-bad6-6626547836e6")
+	)
+	(label "V_PROT" (at 58.4200 45.7200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "50f1250b-ea37-513a-9899-ceaeec619f34")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 63.5000 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "89f356ec-03c1-520e-946a-2f74df3a215a")
+		(property "Reference" "C1"
+			(at 68.5800 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470uF/25V"
+			(at 68.5800 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 63.5000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 63.5000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a896bbf5-7ebf-587a-8c1c-1560f6953053"))
+		(pin "2" (uuid "c8253b4b-fdb5-550f-bc6b-e28a26624e92"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 76.2000 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e491929-b1cc-536e-9543-dde6290ce9b0")
+		(property "Reference" "C4"
+			(at 80.0100 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100nF"
+			(at 80.0100 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 76.2000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 76.2000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c9f538e5-82f3-5068-b5ce-d023bdd42388"))
+		(pin "2" (uuid "4eb8a85f-34e9-577d-8006-343a75c97a74"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 63.5000 45.7200) (xy 63.5000 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "5ecdffa5-3d62-5150-b5a8-7753e5da2d1a")
+	)
+	(junction (at 63.5000 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "79f12dbf-d3cd-5179-8e8c-52157149fa51")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 63.5000 69.8500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ed8e98f6-1c9c-5b35-8136-b39bddcceac7")
+		(property "Reference" "#PWR003"
+			(at 63.5000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 63.5000 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 63.5000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 63.5000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d520a0b7-cc04-5301-8272-cb3d1c03694e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 63.5000 64.7700) (xy 63.5000 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "3cbd0a1f-59f4-59fb-b0c8-28af61979c57")
+	)
+	(wire (pts (xy 76.2000 45.7200) (xy 76.2000 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "2e3611eb-d4ab-5560-bd4b-ee741f2b4b42")
+	)
+	(junction (at 76.2000 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "5f855493-b9fb-5eaf-9725-ce5cbdb6b4dc")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2000 69.8500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b9383c65-9d7a-5a70-92da-3bc47367d106")
+		(property "Reference" "#PWR004"
+			(at 76.2000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 76.2000 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 76.2000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 76.2000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1c7d6304-f771-5b77-8071-6508950c335b"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 76.2000 64.7700) (xy 76.2000 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "e06e7ffd-118c-5fb2-8283-85324202dbfa")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 86.3600 55.8800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b16cc165-0bf9-5faf-96b5-96679b276138")
+		(property "Reference" "R2"
+			(at 90.1700 53.3400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.8k"
+			(at 90.1700 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 86.3600 55.8800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 55.8800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d91ea650-beee-59c3-897c-05a29e7fcf4b"))
+		(pin "2" (uuid "b35bd190-e1ae-54ea-ac91-449f7d56b675"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 86.3600 68.5800 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c912daf-8f4b-55d7-906c-51381eefbb29")
+		(property "Reference" "D6"
+			(at 92.7100 67.3100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "LED_GRN"
+			(at 92.7100 69.8500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm_Horizontal_O1.27mm_Z10.0mm"
+			(at 86.3600 68.5800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 68.5800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1ac094af-3a4a-5061-91e5-f2fbddef1305"))
+		(pin "2" (uuid "29dc7ce8-262e-59cf-8802-7e43fddbec59"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 86.3600 45.7200) (xy 86.3600 52.0700))
+		(stroke (width 0) (type default))
+		(uuid "63eacdd5-347c-5d95-8716-f72ad7b7a9df")
+	)
+	(junction (at 86.3600 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "43f50de6-49e4-5b16-a2a1-8a6b9e14afc8")
+	)
+	(wire (pts (xy 86.3600 59.6900) (xy 86.3600 64.7700))
+		(stroke (width 0) (type default))
+		(uuid "d54b393a-3739-5e43-8a09-c966d0cd3239")
+	)
+	(wire (pts (xy 86.3600 72.3900) (xy 86.3600 76.2000))
+		(stroke (width 0) (type default))
+		(uuid "a5a5dca3-e9e9-525e-8526-fc3eb49aebce")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.3600 76.2000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "eb104742-6813-5429-ade8-03b231e51645")
+		(property "Reference" "#PWR005"
+			(at 86.3600 76.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 86.3600 78.7400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 86.3600 76.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 76.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a8d37d7c-ea20-5bd7-821b-89af3b19a6ac"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 100.3300 45.7200) (xy 149.8600 45.7200))
+		(stroke (width 0) (type default))
+		(uuid "4d122d7d-e6ee-5525-8965-1632f809aac0")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 149.8600 38.1000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f40c0e4d-c439-545d-943d-c8da86a5f968")
+		(property "Reference" "#PWR006"
+			(at 149.8600 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 149.8600 35.5600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 149.8600 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 149.8600 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "0be40fa4-6d91-5ee4-932a-ea3914198513"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 149.8600 45.7200) (xy 149.8600 38.1000))
+		(stroke (width 0) (type default))
+		(uuid "1ab2a8d5-1247-5b63-ba48-33ab44e4fd0e")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 106.6800 38.1000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "43c655c3-35bb-5038-9e0c-36b777fdaddb")
+		(property "Reference" "#FLG007"
+			(at 106.6800 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 106.6800 34.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 106.6800 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 106.6800 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1cd0b920-e232-52ae-a359-f6bdfd6eeb51"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#FLG007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 106.6800 45.7200) (xy 106.6800 38.1000))
+		(stroke (width 0) (type default))
+		(uuid "fb649d6f-59b6-5476-917d-cecf432e43a3")
+	)
+	(junction (at 106.6800 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "7336b85d-68ee-5da1-85b5-33b9f059c748")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 114.3000 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "506d8fbe-86a5-5446-b9cb-f83d1b8d8804")
+		(property "Reference" "C2"
+			(at 119.3800 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470uF/25V"
+			(at 119.3800 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 114.3000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 114.3000 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "57e67737-cb1e-527f-8f71-64dab721bf5e"))
+		(pin "2" (uuid "693d0079-3ea9-559a-b257-5e152f2cb104"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 129.5400 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e4772e3f-5570-5c7a-9893-2cf311b6a6ff")
+		(property "Reference" "C5"
+			(at 133.3500 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100nF"
+			(at 133.3500 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 129.5400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 129.5400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ef249998-a812-53ff-9df2-960baf2bbbe9"))
+		(pin "2" (uuid "e1ce3fda-3388-53f4-a130-67db34515406"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 142.2400 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "03546844-41ac-5d0b-82d3-3e451542106f")
+		(property "Reference" "C6"
+			(at 146.0500 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100nF"
+			(at 146.0500 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 142.2400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 142.2400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "adfc7569-c7f6-5c98-ba08-a1456eec987e"))
+		(pin "2" (uuid "5b4c0a8b-499d-5b84-ac44-bef89697d21e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 114.3000 45.7200) (xy 114.3000 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "811b64eb-bb8d-57cf-b92b-1ddc31f09239")
+	)
+	(junction (at 114.3000 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "031257fa-11a3-587b-9cc4-4eb872104a9f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3000 69.8500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f0aa43fd-c114-51b8-81f9-0b8d405f7e54")
+		(property "Reference" "#PWR008"
+			(at 114.3000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 114.3000 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 114.3000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 114.3000 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "37f6683a-ca9f-567f-ac0b-c00c1f3f5f05"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 114.3000 64.7700) (xy 114.3000 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "fff4e353-e605-59d5-86ee-53040702264e")
+	)
+	(wire (pts (xy 129.5400 45.7200) (xy 129.5400 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "c6dbc104-4f5c-5cf0-955f-0bfbfaddcc4f")
+	)
+	(junction (at 129.5400 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "3e022cab-9c62-5cd7-b395-0bacb9627bd6")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.5400 69.8500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c3dcd334-8d0f-5316-ad10-cc6bea6abcf9")
+		(property "Reference" "#PWR009"
+			(at 129.5400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 129.5400 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 129.5400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 129.5400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "958ed3cc-a477-5f66-b4be-48deb3c2d6fc"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 129.5400 64.7700) (xy 129.5400 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "75fbbbb9-f4e1-5424-a5b1-529951e2d3c8")
+	)
+	(wire (pts (xy 142.2400 45.7200) (xy 142.2400 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "e84db8a0-ed9f-5205-abab-97ef22f09dd8")
+	)
+	(junction (at 142.2400 45.7200) (diameter 0) (color 0 0 0 0)
+		(uuid "4c681041-b977-5a54-84e8-da249231b9d6")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.2400 69.8500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "657edb4b-4269-5109-8d70-e78e03a00d97")
+		(property "Reference" "#PWR010"
+			(at 142.2400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 142.2400 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 142.2400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 142.2400 69.8500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "247abc3c-2d9b-5e48-b385-12d46c77ffa7"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 142.2400 64.7700) (xy 142.2400 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "cefc5397-8e8e-5795-8c1a-d1da9cf3086b")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 124.4600 88.9000 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5a4ef0f2-7afd-5045-843a-7b244713001b")
+		(property "Reference" "U1"
+			(at 127.0000 86.3600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 127.0000 91.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 124.4600 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 124.4600 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "4" (uuid "71a09074-3c78-5d78-b093-0cf844fec34a"))
+		(pin "8" (uuid "07901579-1ee6-5ea8-ac64-7c77e0862774"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U1")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 147.3200 88.9000 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3699c553-e66e-55b1-9a95-3bde3fcbe735")
+		(property "Reference" "U2"
+			(at 149.8600 86.3600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 149.8600 91.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 147.3200 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 147.3200 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "4" (uuid "951beaf5-70a9-53db-b05b-82c150fb033f"))
+		(pin "8" (uuid "a501b0e1-6543-5291-949d-74a1a14f84df"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U2")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 121.9200 78.7400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3a26ce7d-b1c4-5028-82ed-11a52b200abd")
+		(property "Reference" "#PWR011"
+			(at 121.9200 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 121.9200 76.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 121.9200 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 121.9200 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "edaeb873-784c-5169-9842-657084a929b4"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 121.9200 81.2800) (xy 121.9200 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "90b19ab3-013c-5954-a5f3-c9f4d2c7584a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.9200 99.0600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6272eb2e-e3e8-5a63-bebb-a0558553c75d")
+		(property "Reference" "#PWR012"
+			(at 121.9200 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 121.9200 101.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 121.9200 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 121.9200 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a0d399e4-6511-5731-88c7-2c11ce77b03b"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 121.9200 96.5200) (xy 121.9200 99.0600))
+		(stroke (width 0) (type default))
+		(uuid "c98f51ba-abe1-543f-9553-e71954fbeb9d")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 144.7800 78.7400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "05d12e38-63ef-5e42-9b1a-9be653171c13")
+		(property "Reference" "#PWR013"
+			(at 144.7800 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 144.7800 76.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 144.7800 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 144.7800 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "697ee90e-7dff-554e-88e3-9928e3e61c36"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 144.7800 81.2800) (xy 144.7800 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "1a00a74c-dca2-5a1c-9593-23bb6e976bce")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.7800 99.0600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e2ce98fd-d105-53b0-ab91-3644e08b0e7d")
+		(property "Reference" "#PWR014"
+			(at 144.7800 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 144.7800 101.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 144.7800 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 144.7800 99.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9286b13a-20fa-5281-90c3-5cd68ae819d8"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 144.7800 96.5200) (xy 144.7800 99.0600))
+		(stroke (width 0) (type default))
+		(uuid "923de47a-2264-50be-ac63-7bea2f0e932e")
+	)
+	(rectangle (start 15.2400 114.3000) (end 165.1000 264.1600)
+		(stroke (width 0.25) (type dash) (color 70 110 170 1))
+		(fill (type none))
+		(uuid "7075326e-91e9-5264-b906-a97f673e9def")
+	)
+	(text "2. DUAL BUFFERED VIRTUAL GROUND (VREF_L / VREF_R = 5.65V) & MOUNTING HOLES" (exclude_from_sim no)
+		(at 17.7800 118.1100 0)
+		(effects (font (size 2.0 2.0) bold) (justify left))
+		(uuid "d6794af6-fc8f-51e8-be8e-c0e652febffe")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 33.0200 144.7800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d6b6f08-e04f-5354-9ff0-4ed3f5bac311")
+		(property "Reference" "R3"
+			(at 36.8300 142.2400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 36.8300 147.3200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 33.0200 144.7800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 33.0200 144.7800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "7da7b520-3dec-5cd0-914f-0294ba58c929"))
+		(pin "2" (uuid "37034191-c261-547c-8e60-d0e6fef763c3"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 33.0200 162.5600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15034fcf-7392-5d47-8e6a-7085640983d1")
+		(property "Reference" "R4"
+			(at 36.8300 160.0200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 36.8300 165.1000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 33.0200 162.5600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 33.0200 162.5600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "852014d8-7fb1-5fca-97a9-fe8ef64c1d75"))
+		(pin "2" (uuid "eaa618d3-78cf-5720-ba55-81f3a91a76b9"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 48.2600 162.5600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d14570ea-84fc-513c-99b8-361c7af9226c")
+		(property "Reference" "C3"
+			(at 52.0700 160.0200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100uF/16V"
+			(at 52.0700 165.1000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 48.2600 162.5600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 48.2600 162.5600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d0fd9cc4-37d3-580a-999b-d0310f501b6c"))
+		(pin "2" (uuid "2b32bd18-2d4f-58dd-bd75-b253ce5979da"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 33.0200 135.8900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6eb7c9cf-1a53-5946-b696-61f42c45c7a3")
+		(property "Reference" "#PWR015"
+			(at 33.0200 135.8900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 33.0200 133.3500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.0200 135.8900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 33.0200 135.8900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "cc72dddf-19ee-5b4f-8582-072b6c6ac49e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 33.0200 140.9700) (xy 33.0200 135.8900))
+		(stroke (width 0) (type default))
+		(uuid "75aae45a-3e47-5646-ab44-33fe49a42d31")
+	)
+	(wire (pts (xy 33.0200 148.5900) (xy 33.0200 158.7500))
+		(stroke (width 0) (type default))
+		(uuid "b9a86374-efd0-5a17-8764-a99cb18973f0")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 33.0200 171.4500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9c679755-b87a-54cd-aec4-e556396c2c22")
+		(property "Reference" "#PWR016"
+			(at 33.0200 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 33.0200 173.9900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.0200 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 33.0200 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "eae4fc80-09df-56df-877f-effa74c058c3"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 33.0200 166.3700) (xy 33.0200 171.4500))
+		(stroke (width 0) (type default))
+		(uuid "eb23f08b-8e50-57f7-b2d2-27d41e69225f")
+	)
+	(junction (at 33.0200 152.4000) (diameter 0) (color 0 0 0 0)
+		(uuid "191b8218-578b-5d0c-b1ee-7713c78539f4")
+	)
+	(wire (pts (xy 33.0200 152.4000) (xy 68.5800 152.4000))
+		(stroke (width 0) (type default))
+		(uuid "f4e1411c-2fc1-51b0-b126-be76e22473d5")
+	)
+	(wire (pts (xy 48.2600 152.4000) (xy 48.2600 158.7500))
+		(stroke (width 0) (type default))
+		(uuid "2514969b-e3b0-5ab3-ae7b-c1039b486472")
+	)
+	(junction (at 48.2600 152.4000) (diameter 0) (color 0 0 0 0)
+		(uuid "71f381d5-2afc-5552-8396-cc0e6e9fc083")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.2600 171.4500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a1428e45-da6a-5510-a7ec-9d8eaaaf552b")
+		(property "Reference" "#PWR017"
+			(at 48.2600 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 48.2600 173.9900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 48.2600 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 48.2600 171.4500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "17cee545-4c78-527f-b2eb-84a4abe54db5"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 48.2600 166.3700) (xy 48.2600 171.4500))
+		(stroke (width 0) (type default))
+		(uuid "2f1b79b9-e064-53b9-9d4f-a42158139ae5")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 86.3600 144.7800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9de98c3-d063-5ba0-8ebf-2f33582abb3a")
+		(property "Reference" "U2"
+			(at 83.8200 137.1600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 83.8200 152.4000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 86.3600 144.7800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 144.7800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "327964fb-cefd-56e1-a3cd-c1c2c9c5d04f"))
+		(pin "2" (uuid "c24fa9a7-da5b-557a-8138-3af37017f74b"))
+		(pin "3" (uuid "34c16f46-77ab-5802-b7c6-14ebf8fed8b0"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 86.3600 175.2600 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "328cb1d0-2d48-5db5-8939-16107163cb7c")
+		(property "Reference" "U2"
+			(at 83.8200 167.6400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 83.8200 182.8800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 86.3600 175.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 175.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "5" (uuid "3fec570a-c20a-5262-9271-13626f0a9ec8"))
+		(pin "6" (uuid "d9cfaeb1-c91f-59ac-8e96-b607e30694b8"))
+		(pin "7" (uuid "4991eb46-b76a-5c45-a20d-5963904ce36e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(junction (at 68.5800 152.4000) (diameter 0) (color 0 0 0 0)
+		(uuid "51a909bf-a48d-5ab6-923e-10e7d97feaa5")
+	)
+	(wire (pts (xy 68.5800 152.4000) (xy 68.5800 142.2400))
+		(stroke (width 0) (type default))
+		(uuid "3d5deaf5-449f-5afd-afc8-7c85591ec65a")
+	)
+	(wire (pts (xy 68.5800 142.2400) (xy 78.7400 142.2400))
+		(stroke (width 0) (type default))
+		(uuid "c11fa6b4-0602-5634-a988-adad907dd112")
+	)
+	(wire (pts (xy 68.5800 152.4000) (xy 68.5800 172.7200))
+		(stroke (width 0) (type default))
+		(uuid "350180d1-2a59-5506-a8e6-45b23e497a4e")
+	)
+	(wire (pts (xy 68.5800 172.7200) (xy 78.7400 172.7200))
+		(stroke (width 0) (type default))
+		(uuid "95a96ba3-3366-59a0-a85c-fe7e3a2a4952")
+	)
+	(wire (pts (xy 93.9800 144.7800) (xy 109.2200 144.7800))
+		(stroke (width 0) (type default))
+		(uuid "e53e092c-da9c-5ace-8523-3fc1f7f11029")
+	)
+	(junction (at 99.0600 144.7800) (diameter 0) (color 0 0 0 0)
+		(uuid "fb05343c-cb2d-5c24-a3c9-bbcf19358cf7")
+	)
+	(wire (pts (xy 99.0600 144.7800) (xy 99.0600 154.9400))
+		(stroke (width 0) (type default))
+		(uuid "079da722-19c3-561f-bc6e-201ea02e606f")
+	)
+	(wire (pts (xy 99.0600 154.9400) (xy 73.6600 154.9400))
+		(stroke (width 0) (type default))
+		(uuid "519d0cc6-9699-5875-932c-551f65bc8085")
+	)
+	(wire (pts (xy 73.6600 154.9400) (xy 73.6600 147.3200))
+		(stroke (width 0) (type default))
+		(uuid "d04ec52b-0934-5266-8fef-fab9620583c1")
+	)
+	(wire (pts (xy 73.6600 147.3200) (xy 78.7400 147.3200))
+		(stroke (width 0) (type default))
+		(uuid "8054705e-0004-5b00-9063-2fdcfbef66a4")
+	)
+	(label "VREF_L" (at 109.2200 144.7800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b36998fa-e19c-511c-9ed9-973a2ba4df10")
+	)
+	(wire (pts (xy 93.9800 175.2600) (xy 109.2200 175.2600))
+		(stroke (width 0) (type default))
+		(uuid "4d7c098b-75e2-5440-b472-ffba535ccf18")
+	)
+	(junction (at 99.0600 175.2600) (diameter 0) (color 0 0 0 0)
+		(uuid "627bcd8a-5c67-5ecb-ad57-8bae88c5f97d")
+	)
+	(wire (pts (xy 99.0600 175.2600) (xy 99.0600 185.4200))
+		(stroke (width 0) (type default))
+		(uuid "bfb75308-050d-5134-8c7e-e7475bc44a9d")
+	)
+	(wire (pts (xy 99.0600 185.4200) (xy 73.6600 185.4200))
+		(stroke (width 0) (type default))
+		(uuid "1db19ead-f26f-5d8a-8318-1c6111c5a99e")
+	)
+	(wire (pts (xy 73.6600 185.4200) (xy 73.6600 177.8000))
+		(stroke (width 0) (type default))
+		(uuid "0f00fc64-ff1f-5757-992a-19491f0705d5")
+	)
+	(wire (pts (xy 73.6600 177.8000) (xy 78.7400 177.8000))
+		(stroke (width 0) (type default))
+		(uuid "f7c67ffb-3cd3-543b-9409-f231e49ea62a")
+	)
+	(label "VREF_R" (at 109.2200 175.2600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ab93b97e-0d79-5ae7-bac6-40bb188f0b5c")
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3")
+		(at 30.4800 213.3600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82ffc94c-3298-5a2a-aab6-3b26d63001d6")
+		(property "Reference" "J2"
+			(at 25.4000 205.7400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "LINE_IN_3.5mm"
+			(at 25.4000 220.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3523N_Horizontal"
+			(at 30.4800 213.3600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 30.4800 213.3600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "R" (uuid "0543de84-13e3-55dd-abb2-618e44e8e086"))
+		(pin "S" (uuid "570adc9b-45cc-5683-883d-9f79361df5c1"))
+		(pin "T" (uuid "f00e416f-9274-5bc3-a37a-1890edd0809f"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 35.5600 210.8200) (xy 43.1800 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "779f78dc-0db7-506f-97ed-50f7d5324e92")
+	)
+	(wire (pts (xy 43.1800 210.8200) (xy 43.1800 205.7400))
+		(stroke (width 0) (type default))
+		(uuid "97472842-1c4d-5942-bc6c-678f1e84c67f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.1800 205.7400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6dbb6241-5807-5769-bf3c-a046c278be6a")
+		(property "Reference" "#PWR018"
+			(at 43.1800 205.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 43.1800 208.2800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 43.1800 205.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 43.1800 205.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3abe755f-cc6f-5c05-9bcf-0fed8402b2cd"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Dual")
+		(at 76.2000 223.5200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1951b8d9-bd16-5e8e-88d5-be8f74bad4f3")
+		(property "Reference" "RV1"
+			(at 60.9600 217.1700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RK097G_10kA"
+			(at 88.9000 223.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK097_Dual_Horizontal"
+			(at 76.2000 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 76.2000 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "71c30249-d720-5b6c-926b-15dcaefa824f"))
+		(pin "2" (uuid "7bd2802b-5a4c-5ba6-8261-192366018c36"))
+		(pin "3" (uuid "5f40a78d-0400-5fda-9d69-d6cae95b809c"))
+		(pin "4" (uuid "a6aadcfb-b045-5263-a9aa-cb2c05d49f90"))
+		(pin "5" (uuid "92d917ec-4bfb-5562-b3c9-07d4d4f952fb"))
+		(pin "6" (uuid "691fc138-9eb2-54d1-ae8c-0abe8791cb10"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 35.5600 215.9000) (xy 58.4200 215.9000))
+		(stroke (width 0) (type default))
+		(uuid "ec066585-f895-5d27-a139-d275c7d0770a")
+	)
+	(wire (pts (xy 58.4200 215.9000) (xy 58.4200 231.1400))
+		(stroke (width 0) (type default))
+		(uuid "893099b0-ce68-52dd-8507-2287fa2a9828")
+	)
+	(wire (pts (xy 58.4200 231.1400) (xy 66.0400 231.1400))
+		(stroke (width 0) (type default))
+		(uuid "8e0286a7-6e4f-5c33-a9e3-e42353258be5")
+	)
+	(wire (pts (xy 66.0400 231.1400) (xy 66.0400 226.0600))
+		(stroke (width 0) (type default))
+		(uuid "676c5f5a-b0e9-558e-b6fd-993590720315")
+	)
+	(wire (pts (xy 35.5600 213.3600) (xy 60.9600 213.3600))
+		(stroke (width 0) (type default))
+		(uuid "361ba04b-b4e5-58f9-a892-d93559973304")
+	)
+	(wire (pts (xy 60.9600 213.3600) (xy 60.9600 236.2200))
+		(stroke (width 0) (type default))
+		(uuid "89c1fab2-d2db-506d-b51a-41ab98bb8fd0")
+	)
+	(wire (pts (xy 60.9600 236.2200) (xy 78.7400 236.2200))
+		(stroke (width 0) (type default))
+		(uuid "a48e8ef5-9381-5c69-a9e9-1faded33646d")
+	)
+	(wire (pts (xy 78.7400 236.2200) (xy 78.7400 226.0600))
+		(stroke (width 0) (type default))
+		(uuid "3a1fbdc7-95d8-5046-976a-0e3d963c0616")
+	)
+	(wire (pts (xy 73.6600 226.0600) (xy 73.6600 231.1400))
+		(stroke (width 0) (type default))
+		(uuid "c2427cf9-6436-55b9-b505-d46ed20f44d1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.6600 231.1400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "30532c7b-171c-57fe-a863-7598c4c96fe3")
+		(property "Reference" "#PWR019"
+			(at 73.6600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 73.6600 233.6800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 73.6600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 73.6600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "43aba9df-6a6f-5a7a-8e8c-a5cd71bed6dc"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 86.3600 226.0600) (xy 86.3600 231.1400))
+		(stroke (width 0) (type default))
+		(uuid "5defc7eb-a151-59bb-b856-96773d9ec723")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.3600 231.1400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7c931ff0-5f27-59aa-b8dd-6a8396344c2b")
+		(property "Reference" "#PWR020"
+			(at 86.3600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 86.3600 233.6800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 86.3600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 86.3600 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "4ca1e5ca-ab75-5639-a3fd-e6dc177fd503"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 69.8500 220.9800) (xy 69.8500 213.3600))
+		(stroke (width 0) (type default))
+		(uuid "c383dade-96fa-53a3-91e0-5b6b0ee2e90b")
+	)
+	(label "POT_L" (at 69.8500 213.3600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "020567b9-ef2d-5d27-8b9c-f3de39f04b79")
+	)
+	(wire (pts (xy 82.5500 220.9800) (xy 82.5500 213.3600))
+		(stroke (width 0) (type default))
+		(uuid "2ee83c10-afbb-5be4-8677-04ada06567ef")
+	)
+	(label "POT_R" (at 82.5500 213.3600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f3095e3f-e124-5098-8549-939fe84bcf2e")
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3")
+		(at 149.8600 215.9000 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "484e3ae7-c6b3-5f04-a30e-4a7fdfbe3a74")
+		(property "Reference" "J3"
+			(at 147.3200 208.2800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "HP_OUT_32R"
+			(at 147.3200 223.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3523N_Horizontal"
+			(at 149.8600 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 149.8600 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "R" (uuid "e1f9b4f2-771a-5bba-b4db-bd7e155aed25"))
+		(pin "S" (uuid "0feed58d-5dab-5ec1-a3b4-db72ca1e46dd"))
+		(pin "T" (uuid "fdb0ea90-3658-5742-b98c-b1acc1fd08b4"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 144.7800 213.3600) (xy 127.0000 213.3600))
+		(stroke (width 0) (type default))
+		(uuid "9e124344-a2c4-583f-a09e-e71b8d53d198")
+	)
+	(wire (pts (xy 127.0000 213.3600) (xy 127.0000 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "46cdb321-8c98-5b86-beec-518d23bb00e8")
+	)
+	(wire (pts (xy 127.0000 208.2800) (xy 119.3800 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "9d12919f-1445-5563-9067-c433765c8fd1")
+	)
+	(wire (pts (xy 119.3800 208.2800) (xy 119.3800 215.9000))
+		(stroke (width 0) (type default))
+		(uuid "c56b4064-ead6-5fb1-808c-80fefa722119")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.3800 215.9000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "53fadd5f-afe8-59c0-b2a5-ae2d699e0d7c")
+		(property "Reference" "#PWR021"
+			(at 119.3800 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 119.3800 218.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 119.3800 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 119.3800 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f389e663-7bd9-5751-8130-23dbca02a8c1"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 144.7800 218.4400) (xy 132.0800 218.4400))
+		(stroke (width 0) (type default))
+		(uuid "5fd91589-b072-5ab9-af46-a66b985e85e2")
+	)
+	(label "HP_OUT_L" (at 132.0800 218.4400 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6a27abef-f770-5493-af99-11dbeaadc87d")
+	)
+	(wire (pts (xy 144.7800 215.9000) (xy 132.0800 215.9000))
+		(stroke (width 0) (type default))
+		(uuid "e1257593-92c7-57f2-856c-e527127e2c35")
+	)
+	(label "HP_OUT_R" (at 132.0800 215.9000 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "feb563d3-c6fd-551b-be6c-641cc0de1e19")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 25.4000 251.4600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "1aa1455a-46d5-5e91-a08a-51046f5ae7d0")
+		(property "Reference" "H1"
+			(at 22.8600 246.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "M3_GND"
+			(at 22.8600 256.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 25.4000 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 25.4000 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "6a358e58-c45c-5f68-a205-1e8220480caa"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 25.4000 254.0000) (xy 25.4000 259.0800))
+		(stroke (width 0) (type default))
+		(uuid "b2af6ec8-8e54-5be3-8e43-f0083baac4bd")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 25.4000 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "53e7b6f0-60bd-5529-8a6c-0b8208a4513b")
+		(property "Reference" "#PWR022"
+			(at 25.4000 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 25.4000 261.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 25.4000 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 25.4000 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "44562cc0-6c77-5c6d-a26f-6d55111af64d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 40.6400 251.4600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "0d06be4b-f62b-5424-92b8-86dac0b1c02d")
+		(property "Reference" "H2"
+			(at 38.1000 246.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "M3_GND"
+			(at 38.1000 256.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 40.6400 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 40.6400 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "0300b88b-c0d3-58df-a022-bc2746ec3523"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 40.6400 254.0000) (xy 40.6400 259.0800))
+		(stroke (width 0) (type default))
+		(uuid "966e575d-26bc-51d0-a04b-5ea8447da40c")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.6400 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "59e29902-e68a-53f5-8c7e-b77ff35b2b9f")
+		(property "Reference" "#PWR023"
+			(at 40.6400 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 40.6400 261.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 40.6400 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 40.6400 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "03292f04-30cd-5c4c-b834-bcfd34d42ce2"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 55.8800 251.4600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "0f50cbff-70c8-55c7-89da-87fceed7893b")
+		(property "Reference" "H3"
+			(at 53.3400 246.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "M3_GND"
+			(at 53.3400 256.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 55.8800 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 55.8800 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e20473b6-fff6-553d-b749-f3ef80d663f5"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 55.8800 254.0000) (xy 55.8800 259.0800))
+		(stroke (width 0) (type default))
+		(uuid "53df872f-ea0d-5d6a-b399-3bf34fdb1de3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.8800 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d7e4a302-da64-50c2-a190-d8a4dc70493d")
+		(property "Reference" "#PWR024"
+			(at 55.8800 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 55.8800 261.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 55.8800 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 55.8800 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ebdbc7c8-a0d5-567e-a73a-291da2955de9"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 71.1200 251.4600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "5167c0d8-6fce-559b-9b9b-0c700d68f316")
+		(property "Reference" "H4"
+			(at 68.5800 246.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "M3_GND"
+			(at 68.5800 256.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 71.1200 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 71.1200 251.4600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "388be547-2114-5ed5-9723-79dd939c35e8"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 71.1200 254.0000) (xy 71.1200 259.0800))
+		(stroke (width 0) (type default))
+		(uuid "75023274-79c4-5ddf-9345-9d8fa22399b1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.1200 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "14cfa1f2-4a8a-5636-89b1-e5b87e71ffc9")
+		(property "Reference" "#PWR025"
+			(at 71.1200 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 71.1200 261.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 71.1200 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 71.1200 259.0800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "8f89d90c-81b7-5042-b520-058dfe5e7f86"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(rectangle (start 172.7200 15.2400) (end 403.8600 134.6200)
+		(stroke (width 0.25) (type dash) (color 70 110 170 1))
+		(fill (type none))
+		(uuid "81f0bd8f-1fec-5bc7-ab3b-00418e3935e3")
+	)
+	(text "3. LEFT CHANNEL — NE5532 + CLASS-AB BUFFER (2.0x / 5.7x GAIN)" (exclude_from_sim no)
+		(at 175.2600 19.0500 0)
+		(effects (font (size 2.0 2.0) bold) (justify left))
+		(uuid "1e3e75e2-5a58-5ec1-8fe0-ad556e44f32b")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 193.0400 78.7400 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf5353f7-48f9-5095-9559-00c79e23a968")
+		(property "Reference" "C8"
+			(at 193.0400 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10uF/16V"
+			(at 193.0400 85.0900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 193.0400 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 193.0400 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5d8cc2d0-14f9-5d3a-8701-dac922c6d496"))
+		(pin "2" (uuid "5cc9427f-1e75-5717-b776-536f4f0b45cb"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 180.3400 78.7400) (xy 189.2300 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "782ae671-1e65-50aa-a5a1-657b27c29536")
+	)
+	(label "POT_L" (at 180.3400 78.7400 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "79f8dc89-dba8-5e1e-895d-638281d7b063")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 205.7400 93.9800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "021f00e9-3e14-542c-95d6-5295d83c3b6d")
+		(property "Reference" "R5"
+			(at 209.5500 91.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 209.5500 96.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 205.7400 93.9800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 205.7400 93.9800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "72bfbaf3-f2a7-52be-bae8-e622c1205647"))
+		(pin "2" (uuid "75bab773-4efd-5877-9b79-0a117b71bf25"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 196.8500 78.7400) (xy 205.7400 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "a5dbe0f3-ee2d-5c05-91ac-1e21019200d9")
+	)
+	(junction (at 205.7400 78.7400) (diameter 0) (color 0 0 0 0)
+		(uuid "19172aff-c4dd-5366-a862-e2b95c7492a9")
+	)
+	(wire (pts (xy 205.7400 78.7400) (xy 205.7400 90.1700))
+		(stroke (width 0) (type default))
+		(uuid "4d6eef60-441f-52f9-82bd-3f7ee5fa4297")
+	)
+	(wire (pts (xy 205.7400 97.7900) (xy 205.7400 104.1400))
+		(stroke (width 0) (type default))
+		(uuid "95d1c874-49cd-5d10-a9c7-0079a63c6f9a")
+	)
+	(label "VREF_L" (at 205.7400 104.1400 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a9680b6b-9653-552d-92a3-7f1770f695a2")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 215.9000 78.7400 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a7705c82-addf-5502-8571-e19b7c72d8ea")
+		(property "Reference" "R7"
+			(at 215.9000 74.9300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 215.9000 82.5500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 215.9000 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 215.9000 78.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b5fea53a-09a9-53cf-8e37-c0ab5c9d6612"))
+		(pin "2" (uuid "b78c24a1-44a4-53d3-a416-e83e3c17e2dc"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 205.7400 78.7400) (xy 212.0900 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "ab04ff8d-e7b6-571a-8af7-7ca8e4b7fe34")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.0600 93.9800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16b72826-2103-5c38-b266-4f02e9886918")
+		(property "Reference" "C7"
+			(at 229.8700 91.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "220pF"
+			(at 229.8700 96.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 226.0600 93.9800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 226.0600 93.9800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "67cf0dd7-2c42-5e31-9bc4-5f414f6a0227"))
+		(pin "2" (uuid "de98d381-2aeb-51d7-908f-ca71c3b55f9b"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 219.7100 78.7400) (xy 226.0600 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "208827cd-d0e8-5047-a6ba-c58d6aa8d0e0")
+	)
+	(junction (at 226.0600 78.7400) (diameter 0) (color 0 0 0 0)
+		(uuid "ace5fc10-7de7-577c-88bb-1a71a87a9b84")
+	)
+	(wire (pts (xy 226.0600 78.7400) (xy 226.0600 90.1700))
+		(stroke (width 0) (type default))
+		(uuid "b9343d85-6a10-5132-a92a-39f1f262bc4e")
+	)
+	(wire (pts (xy 226.0600 97.7900) (xy 226.0600 104.1400))
+		(stroke (width 0) (type default))
+		(uuid "114f4f6e-b602-5bdd-98cf-ad596e9bea3f")
+	)
+	(wire (pts (xy 205.7400 104.1400) (xy 226.0600 104.1400))
+		(stroke (width 0) (type default))
+		(uuid "b2087c43-8dee-5272-ac00-786984591380")
+	)
+	(junction (at 205.7400 104.1400) (diameter 0) (color 0 0 0 0)
+		(uuid "1bb43df8-92cf-502f-816b-15777cffbb26")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 251.4600 81.2800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a98927ad-e1bf-5699-a0d1-baf3ca0145c4")
+		(property "Reference" "U1"
+			(at 248.9200 73.6600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 248.9200 88.9000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 251.4600 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 251.4600 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "428e2eef-db42-5e6f-a5f8-592b2e1179ad"))
+		(pin "2" (uuid "0d0535bb-66ec-5a9c-86d5-d5a6c7bf6782"))
+		(pin "3" (uuid "5b3b8e12-7e9e-5f21-94dd-1ef2e9604dc9"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 226.0600 78.7400) (xy 243.8400 78.7400))
+		(stroke (width 0) (type default))
+		(uuid "5f26e915-8d4d-54b0-a4aa-a9e9d6347a5f")
+	)
+	(wire (pts (xy 238.7600 83.8200) (xy 243.8400 83.8200))
+		(stroke (width 0) (type default))
+		(uuid "50adba62-6731-50ed-a4a8-057eddc634b1")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.7600 96.5200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bb64ab8-b279-5652-bdc0-9358d8396814")
+		(property "Reference" "R11"
+			(at 242.5700 93.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 242.5700 99.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 238.7600 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 238.7600 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "37e3d615-f142-5e65-917a-8404044e0cce"))
+		(pin "2" (uuid "81528980-1ea8-57d7-8c18-13f35c768e6c"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 238.7600 111.7600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "53241182-5834-5201-a37a-37699f450260")
+		(property "Reference" "C11"
+			(at 243.8400 109.2200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "22uF/16V"
+			(at 243.8400 114.3000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 238.7600 111.7600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 238.7600 111.7600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "6edfd36e-2847-51aa-bda0-f944b2a99808"))
+		(pin "2" (uuid "e538ca21-f02d-5318-b7a9-dc0b6dfacf9e"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 238.7600 83.8200) (xy 238.7600 92.7100))
+		(stroke (width 0) (type default))
+		(uuid "1efe8aec-d79d-5f7f-8913-8d386d685bf4")
+	)
+	(junction (at 238.7600 83.8200) (diameter 0) (color 0 0 0 0)
+		(uuid "64de510a-f8da-5865-a328-6a22bc295432")
+	)
+	(wire (pts (xy 238.7600 100.3300) (xy 238.7600 107.9500))
+		(stroke (width 0) (type default))
+		(uuid "f0aca8a1-61d2-5645-becf-53ad4f18675d")
+	)
+	(wire (pts (xy 238.7600 115.5700) (xy 238.7600 104.1400))
+		(stroke (width 0) (type default))
+		(uuid "4051543c-2eff-5d77-8149-ca8cd0731298")
+	)
+	(wire (pts (xy 238.7600 104.1400) (xy 226.0600 104.1400))
+		(stroke (width 0) (type default))
+		(uuid "e4275e36-8461-589f-93c2-28d956cf9b7c")
+	)
+	(junction (at 226.0600 104.1400) (diameter 0) (color 0 0 0 0)
+		(uuid "7fe2b53c-e23b-534c-9f11-96276c40fb08")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 271.7800 48.2600 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ef78e0fe-29a2-5915-9ea3-baccf2455095")
+		(property "Reference" "R9"
+			(at 271.7800 44.4500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "47k"
+			(at 271.7800 52.0700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 271.7800 48.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 271.7800 48.2600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "18452c46-fd61-54dd-af3b-5560b1bd0112"))
+		(pin "2" (uuid "7605c6e6-405a-51ad-8bde-61358faf3518"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 271.7800 38.1000 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73bf2e37-57b5-5aca-b51e-e0aaa7f3d8ae")
+		(property "Reference" "C13"
+			(at 271.7800 33.0200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "15pF"
+			(at 271.7800 43.1800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 271.7800 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 271.7800 38.1000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d1da7002-9644-583a-82bb-38738ea103a6"))
+		(pin "2" (uuid "f9a9be72-b425-5b69-b088-8442cd813085"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 259.0800 27.9400 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a4a047b-3789-50a6-ab4c-6fe8dbed1c92")
+		(property "Reference" "R13"
+			(at 259.0800 24.1300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "12k"
+			(at 259.0800 31.7500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 259.0800 27.9400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 259.0800 27.9400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c65f11a1-29fb-5fe0-bc8e-ae2b64d5a52a"))
+		(pin "2" (uuid "1ae8c2e0-6804-5897-bbb2-d27a9e6ccd20"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DPDT_x2")
+		(at 284.4800 27.9400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b4949588-90c0-5287-a40e-8cd8c1b83342")
+		(property "Reference" "SW1"
+			(at 294.6400 25.4000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GAIN_2x_5.7x"
+			(at 294.6400 30.4800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011AQN_DPDT_Angled"
+			(at 284.4800 27.9400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 284.4800 27.9400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "dbc2172d-0820-5a6d-bfcc-154e4399b814"))
+		(pin "2" (uuid "5a9a617f-f736-59cd-8ad6-2ccf2e5f0c14"))
+		(pin "3" (uuid "5bcd333b-f02d-58c1-a31b-1fefea5e0b94"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect (at 289.5600 30.4800)
+		(uuid "80d0bc78-7ea6-59e7-a993-0c44794521a7")
+	)
+	(wire (pts (xy 238.7600 83.8200) (xy 238.7600 27.9400))
+		(stroke (width 0) (type default))
+		(uuid "a21f119b-5a70-5095-bce9-e750c5465522")
+	)
+	(junction (at 238.7600 48.2600) (diameter 0) (color 0 0 0 0)
+		(uuid "21acaf03-4d15-5397-a72f-dc15bb043e3e")
+	)
+	(junction (at 238.7600 38.1000) (diameter 0) (color 0 0 0 0)
+		(uuid "1cdb8106-a7e6-54f5-99c7-62d1f1a48f2b")
+	)
+	(wire (pts (xy 238.7600 48.2600) (xy 267.9700 48.2600))
+		(stroke (width 0) (type default))
+		(uuid "1699a1aa-3186-5e6b-a69f-f072838d16c2")
+	)
+	(wire (pts (xy 238.7600 38.1000) (xy 267.9700 38.1000))
+		(stroke (width 0) (type default))
+		(uuid "a51a9607-fcd8-58d9-b5e5-e4caab5c0ac5")
+	)
+	(wire (pts (xy 238.7600 27.9400) (xy 255.2700 27.9400))
+		(stroke (width 0) (type default))
+		(uuid "3692e725-b09a-586f-bcc7-e7eedcbb80e6")
+	)
+	(wire (pts (xy 262.8900 27.9400) (xy 279.4000 27.9400))
+		(stroke (width 0) (type default))
+		(uuid "e18a28d8-62a7-5a9a-b5ca-0981d4860bbb")
+	)
+	(wire (pts (xy 275.5900 48.2600) (xy 342.9000 48.2600))
+		(stroke (width 0) (type default))
+		(uuid "2f606b6b-c116-50ef-8000-a28c824a2b56")
+	)
+	(wire (pts (xy 275.5900 38.1000) (xy 342.9000 38.1000))
+		(stroke (width 0) (type default))
+		(uuid "9fb22229-120f-59b9-81e5-27e0d0e45db3")
+	)
+	(wire (pts (xy 289.5600 25.4000) (xy 342.9000 25.4000))
+		(stroke (width 0) (type default))
+		(uuid "f70b62f1-fe35-54d2-bade-ea03599ef59e")
+	)
+	(wire (pts (xy 342.9000 25.4000) (xy 342.9000 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "29eb4712-6fac-5db4-ad68-f2c72f3daa15")
+	)
+	(junction (at 342.9000 48.2600) (diameter 0) (color 0 0 0 0)
+		(uuid "e56dd7b2-d153-59f2-9017-0cafedf14955")
+	)
+	(junction (at 342.9000 38.1000) (diameter 0) (color 0 0 0 0)
+		(uuid "5305492d-407e-5fd2-81d2-97b98c4d9cc8")
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 294.6400 73.6600 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "edf032da-c7b2-547b-bbfd-9111c2da7b82")
+		(property "Reference" "D2"
+			(at 287.0200 72.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1N4148W"
+			(at 287.0200 74.9300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 294.6400 73.6600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 73.6600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3f1af5d8-2a84-5f1a-a5c4-0972b18b6a36"))
+		(pin "2" (uuid "e515f7b2-aacc-5add-abc9-acee0e5f16ce"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 294.6400 88.9000 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7fcfb66c-853c-5dad-bf27-9e38013bfb03")
+		(property "Reference" "D3"
+			(at 287.0200 87.6300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1N4148W"
+			(at 287.0200 90.1700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 294.6400 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 88.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9e696220-9cb1-5d31-b2d3-3c77b99ecd3c"))
+		(pin "2" (uuid "0cff1864-c2e7-5fed-8827-dd2d9ce52f85"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 294.6400 60.9600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ba6a48af-0875-55d3-8d16-43309ef48f58")
+		(property "Reference" "R15"
+			(at 298.4500 58.4200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 298.4500 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 294.6400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 60.9600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1634a96d-103e-5d61-9139-201d5c72e733"))
+		(pin "2" (uuid "c3151723-fb78-5122-954a-e9a860183644"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 294.6400 101.6000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e5b136e-4092-5c46-aae9-9dbcc32750e8")
+		(property "Reference" "R17"
+			(at 298.4500 99.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 298.4500 104.1400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 294.6400 101.6000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 101.6000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f266d62d-0323-5004-acbe-80ce05218433"))
+		(pin "2" (uuid "09fab495-caf4-54b0-9131-0296b5911e7d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 259.0800 81.2800) (xy 294.6400 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "1cbb70bb-9afa-5dd5-9994-9b0564f57382")
+	)
+	(junction (at 294.6400 81.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "1b240451-1492-50f8-b1ac-1698423f9757")
+	)
+	(wire (pts (xy 294.6400 81.2800) (xy 294.6400 77.4700))
+		(stroke (width 0) (type default))
+		(uuid "b57a0cdf-c5c5-5976-972b-0137fe6ebe7c")
+	)
+	(wire (pts (xy 294.6400 81.2800) (xy 294.6400 85.0900))
+		(stroke (width 0) (type default))
+		(uuid "8842eeea-c8a2-5114-b9b7-94a61eea0a46")
+	)
+	(wire (pts (xy 294.6400 64.7700) (xy 294.6400 69.8500))
+		(stroke (width 0) (type default))
+		(uuid "7b4ae8f1-437c-505d-a2e0-e2d0dcd63feb")
+	)
+	(wire (pts (xy 294.6400 92.7100) (xy 294.6400 97.7900))
+		(stroke (width 0) (type default))
+		(uuid "3ab39751-ee4a-5c22-896b-3ab0ae77dfa3")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 294.6400 54.6100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "97f40908-52a3-5bea-9e88-b752dec408f7")
+		(property "Reference" "#PWR026"
+			(at 294.6400 54.6100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 294.6400 52.0700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 294.6400 54.6100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 54.6100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e6b93ca4-0855-5fd0-8592-bd8a6cc777b4"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 57.1500) (xy 294.6400 54.6100))
+		(stroke (width 0) (type default))
+		(uuid "55218755-a916-576b-bf16-06ccc31bbbd9")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 294.6400 107.9500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a3e2e71e-5ec7-57d3-ad50-7405e945bb97")
+		(property "Reference" "#PWR027"
+			(at 294.6400 107.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 294.6400 110.4900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 294.6400 107.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 107.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "dbca5b2e-5f58-5d34-8b5a-6d8bb0debf61"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 105.4100) (xy 294.6400 107.9500))
+		(stroke (width 0) (type default))
+		(uuid "378e8b65-fdaa-5b17-a461-010d11c02713")
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_NPN_BEC")
+		(at 320.0400 66.0400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d1e37f99-b626-51be-9d8f-933bf8815698")
+		(property "Reference" "Q1"
+			(at 326.3900 63.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SS8050"
+			(at 326.3900 68.5800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 320.0400 66.0400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 320.0400 66.0400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "63386fe2-027a-528f-b305-6aca38068988"))
+		(pin "2" (uuid "ba425858-d65c-5a8d-a038-1425cdcfe61d"))
+		(pin "3" (uuid "4e7df64f-5aa0-5e97-8ab5-48243a809f38"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_PNP_BEC")
+		(at 320.0400 96.5200 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e43a0de0-5fa6-5659-9511-ee0338142ac3")
+		(property "Reference" "Q2"
+			(at 326.3900 93.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SS8550"
+			(at 326.3900 99.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 320.0400 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 320.0400 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "1f9f09e5-03e2-5d5f-9611-21dd4ee5077d"))
+		(pin "2" (uuid "425d0cf4-9a93-50f8-ae81-f701de8fd294"))
+		(pin "3" (uuid "492184e4-9f1d-500a-ba44-920675a32e53"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 66.0400) (xy 314.9600 66.0400))
+		(stroke (width 0) (type default))
+		(uuid "3a279d02-6082-51c2-8cb3-1f51e806170a")
+	)
+	(junction (at 294.6400 66.0400) (diameter 0) (color 0 0 0 0)
+		(uuid "8a7e423c-1aa8-58d6-a750-b6fc27c16b8d")
+	)
+	(wire (pts (xy 294.6400 96.5200) (xy 314.9600 96.5200))
+		(stroke (width 0) (type default))
+		(uuid "e3b5b014-a7c4-5b0d-8e77-1e1a3526c5e0")
+	)
+	(junction (at 294.6400 96.5200) (diameter 0) (color 0 0 0 0)
+		(uuid "10ef4f30-3aa2-592a-88ce-7cf583f4f484")
+	)
+	(wire (pts (xy 322.5800 60.9600) (xy 322.5800 57.1500))
+		(stroke (width 0) (type default))
+		(uuid "fed34dd8-e8ec-58e5-adca-5eb05fa4f1c0")
+	)
+	(label "V_PROT" (at 322.5800 57.1500 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4e9b3383-f1dc-508a-bdc3-79a435d917ca")
+	)
+	(wire (pts (xy 322.5800 101.6000) (xy 322.5800 105.4100))
+		(stroke (width 0) (type default))
+		(uuid "85b80de9-876b-5602-9b58-a8df78a4d3bf")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 322.5800 105.4100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "304faafe-4391-5118-9abf-441d0f724737")
+		(property "Reference" "#PWR028"
+			(at 322.5800 105.4100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 322.5800 107.9500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 322.5800 105.4100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 105.4100 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "77e0ced8-65d0-54e1-a444-3c8a44550151"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 322.5800 76.2000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a0e2b4a-a711-5b2e-b4e9-e56f5b1cdcf2")
+		(property "Reference" "R19"
+			(at 326.3900 73.6600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "2.2R"
+			(at 326.3900 78.7400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 322.5800 76.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 76.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a17f4790-6402-5c26-b321-86ebd82ac2ef"))
+		(pin "2" (uuid "0ef1959f-a808-5889-ae04-8dda0a574290"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 322.5800 86.3600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8027aa3f-ebcc-536c-b261-ac0c1ed41ff2")
+		(property "Reference" "R21"
+			(at 326.3900 83.8200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "2.2R"
+			(at 326.3900 88.9000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 322.5800 86.3600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 86.3600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "68eeb445-0122-5bba-b419-42e5086499f8"))
+		(pin "2" (uuid "56ab23b9-bba3-5e3d-b70d-143793883bac"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 322.5800 71.1200) (xy 322.5800 72.3900))
+		(stroke (width 0) (type default))
+		(uuid "ea8524bf-0221-5efd-b2b5-c59211289d30")
+	)
+	(wire (pts (xy 322.5800 80.0100) (xy 322.5800 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "25780184-7e94-5508-a42e-1c075aa1ee84")
+	)
+	(wire (pts (xy 322.5800 91.4400) (xy 322.5800 90.1700))
+		(stroke (width 0) (type default))
+		(uuid "7111a83e-44b0-514f-a8f2-9341a28118f7")
+	)
+	(wire (pts (xy 322.5800 82.5500) (xy 322.5800 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "3de116e5-51d9-58db-b713-3e6bd050748c")
+	)
+	(junction (at 322.5800 81.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "6c4ea743-75a9-5458-9629-e450d079c9c5")
+	)
+	(wire (pts (xy 322.5800 81.2800) (xy 342.9000 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "cb170583-d710-592f-801f-f6693cf835e9")
+	)
+	(junction (at 342.9000 81.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "9d46edc4-5207-5ad6-85e5-20c9a1c82a9e")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 358.1400 81.2800 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6362dae-9248-5611-a0b8-3061a4825458")
+		(property "Reference" "C15"
+			(at 358.1400 74.9300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470uF/25V"
+			(at 358.1400 87.6300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 358.1400 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 358.1400 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "688864b9-978a-57f3-8a42-3e05e557d972"))
+		(pin "2" (uuid "a3ac2bf3-f511-54df-afa4-b27a1cb6ed53"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.9200 81.2800 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e3db0dd-0b19-5fe6-ac57-fd5aa367d42d")
+		(property "Reference" "R25"
+			(at 375.9200 77.4700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0R"
+			(at 375.9200 85.0900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 375.9200 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 375.9200 81.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "353a46b9-9c36-5a77-87f2-292d1f9f7a94"))
+		(pin "2" (uuid "1c92c223-faf6-552c-9a05-aa9690db6672"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 388.6200 96.5200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "506da8f8-1c98-568e-bbc3-81a9866c5de5")
+		(property "Reference" "R23"
+			(at 392.4300 93.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 392.4300 99.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 388.6200 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 388.6200 96.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f87e9ee7-4915-5966-b0cf-4b334e53b4ba"))
+		(pin "2" (uuid "d203276c-aa42-59e7-9414-10f439e07229"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 342.9000 81.2800) (xy 354.3300 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "7b74ac45-bb0f-5759-8a00-421831e3445b")
+	)
+	(wire (pts (xy 361.9500 81.2800) (xy 372.1100 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "65806d5c-df89-5a8d-bf78-f1e264cf19e4")
+	)
+	(wire (pts (xy 379.7300 81.2800) (xy 396.2400 81.2800))
+		(stroke (width 0) (type default))
+		(uuid "3ccc32f1-ab2f-523c-8aec-6e37ec6d4a25")
+	)
+	(wire (pts (xy 388.6200 81.2800) (xy 388.6200 92.7100))
+		(stroke (width 0) (type default))
+		(uuid "d423f6ac-1413-568f-aba1-f5c005bc1374")
+	)
+	(junction (at 388.6200 81.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "9db908a6-a9dd-5785-a986-271f4db1a7ef")
+	)
+	(wire (pts (xy 388.6200 100.3300) (xy 388.6200 106.6800))
+		(stroke (width 0) (type default))
+		(uuid "d3df0dcc-aaed-5018-9fd0-ba39d615ae82")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.6200 106.6800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "28f91b95-d266-525e-bc0c-38f4251ed0c6")
+		(property "Reference" "#PWR029"
+			(at 388.6200 106.6800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 388.6200 109.2200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 388.6200 106.6800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 388.6200 106.6800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "7d67fb69-13d9-5954-a550-c8039c9cad5a"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "HP_OUT_L" (at 396.2400 81.2800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "af69654e-58ce-5fcd-bf08-4bebce73f2b8")
+	)
+	(rectangle (start 172.7200 144.7800) (end 403.8600 264.1600)
+		(stroke (width 0.25) (type dash) (color 70 110 170 1))
+		(fill (type none))
+		(uuid "fe0b84b6-f870-56b0-a6e6-0304ecc4afcb")
+	)
+	(text "4. RIGHT CHANNEL — NE5532 + CLASS-AB BUFFER (2.0x / 5.7x GAIN)" (exclude_from_sim no)
+		(at 175.2600 148.5900 0)
+		(effects (font (size 2.0 2.0) bold) (justify left))
+		(uuid "89822979-5681-5f8c-8781-756aab727c89")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 193.0400 208.2800 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d7bb8687-0d63-51e0-81d6-6ff8445eb093")
+		(property "Reference" "C9"
+			(at 193.0400 201.9300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10uF/16V"
+			(at 193.0400 214.6300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 193.0400 208.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 193.0400 208.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ed9eae22-69a1-560c-8004-2becde234e31"))
+		(pin "2" (uuid "43a10c42-646e-5a0a-97f0-3dfe625d545c"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 180.3400 208.2800) (xy 189.2300 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "e5b3131a-aa58-5087-ba23-ea4df5ddd6d2")
+	)
+	(label "POT_R" (at 180.3400 208.2800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6bfe5c0b-dcaf-5067-9b9c-487b37525385")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 205.7400 223.5200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "386a7f51-4216-5be1-98ee-1c6691abf18b")
+		(property "Reference" "R6"
+			(at 209.5500 220.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 209.5500 226.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 205.7400 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 205.7400 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "7f80a617-017f-5a47-82ad-e9f7c3829d52"))
+		(pin "2" (uuid "b8f15150-3299-5a11-b1ed-5b6c22406243"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 196.8500 208.2800) (xy 205.7400 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "8122fc3f-03fe-5efd-9829-6fb2ca1a6eb8")
+	)
+	(junction (at 205.7400 208.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "d8093205-03f7-513f-8afd-2ca938c9c651")
+	)
+	(wire (pts (xy 205.7400 208.2800) (xy 205.7400 219.7100))
+		(stroke (width 0) (type default))
+		(uuid "007cb0cc-fa35-5daf-be3d-89e540119d4c")
+	)
+	(wire (pts (xy 205.7400 227.3300) (xy 205.7400 233.6800))
+		(stroke (width 0) (type default))
+		(uuid "19c41de7-cbcd-59d4-b025-b927065097d6")
+	)
+	(label "VREF_R" (at 205.7400 233.6800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c817102c-9873-5cab-9935-98f277c2cc63")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 215.9000 208.2800 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb77ad72-4b2d-5cd0-a243-da9211889e71")
+		(property "Reference" "R8"
+			(at 215.9000 204.4700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 215.9000 212.0900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 215.9000 208.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 215.9000 208.2800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "6b818f6b-e8df-56fe-8fe8-5f4d14243a4f"))
+		(pin "2" (uuid "658cd800-95ba-583f-86f7-8e9aba48192f"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 205.7400 208.2800) (xy 212.0900 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "48f5fd23-988a-5306-858d-5a083fe79594")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.0600 223.5200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a3bee38b-2ce1-5da9-bbe3-658f00b48868")
+		(property "Reference" "C10"
+			(at 229.8700 220.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "220pF"
+			(at 229.8700 226.0600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 226.0600 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 226.0600 223.5200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "919e3577-d49c-567a-bc41-46af1cb3049f"))
+		(pin "2" (uuid "19a1f32a-d48a-526d-bc08-a83676984936"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 219.7100 208.2800) (xy 226.0600 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "6a1a419e-3f38-5d55-b012-3b7797c8e504")
+	)
+	(junction (at 226.0600 208.2800) (diameter 0) (color 0 0 0 0)
+		(uuid "13e3d691-07a1-54a0-a976-876cce17794d")
+	)
+	(wire (pts (xy 226.0600 208.2800) (xy 226.0600 219.7100))
+		(stroke (width 0) (type default))
+		(uuid "af115757-a1fd-5c8f-9747-811dad20c463")
+	)
+	(wire (pts (xy 226.0600 227.3300) (xy 226.0600 233.6800))
+		(stroke (width 0) (type default))
+		(uuid "2eeedb71-ebe8-51b2-9c7c-318a6cfe9650")
+	)
+	(wire (pts (xy 205.7400 233.6800) (xy 226.0600 233.6800))
+		(stroke (width 0) (type default))
+		(uuid "5eca123e-127b-59d5-8515-0c02cb4a8d49")
+	)
+	(junction (at 205.7400 233.6800) (diameter 0) (color 0 0 0 0)
+		(uuid "5093c4da-da07-5484-ad48-34edcb7fe82a")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:NE5532")
+		(at 251.4600 210.8200 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5fa5a16-9273-53b3-877b-a4f1dd0d9bd2")
+		(property "Reference" "U1"
+			(at 248.9200 203.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "NE5532DR"
+			(at 248.9200 218.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 251.4600 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 251.4600 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "5" (uuid "41aa7865-6af3-57a3-9a22-0ec358cef1a0"))
+		(pin "6" (uuid "f57af854-4af7-507a-94a9-059d1a7bd7bb"))
+		(pin "7" (uuid "34b87d2e-00c7-5cbb-9c41-ba307694f3f7"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "U1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 226.0600 208.2800) (xy 243.8400 208.2800))
+		(stroke (width 0) (type default))
+		(uuid "88cafb76-4c8b-521b-8282-6683f9d7c8f2")
+	)
+	(wire (pts (xy 238.7600 213.3600) (xy 243.8400 213.3600))
+		(stroke (width 0) (type default))
+		(uuid "4ff68f7e-b78a-55c3-b02d-ab2ddab2a7c3")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.7600 226.0600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1da2c1dd-31d9-58a8-b18f-ba28c8dba4df")
+		(property "Reference" "R12"
+			(at 242.5700 223.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 242.5700 228.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 238.7600 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 238.7600 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "300abdf2-cd04-5eaf-ad37-bf0d191fe373"))
+		(pin "2" (uuid "62cf2db5-70d4-5838-81e9-ae5b55ecc974"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 238.7600 241.3000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d33258b0-68eb-5420-bb0a-d1078ba0704a")
+		(property "Reference" "C12"
+			(at 243.8400 238.7600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "22uF/16V"
+			(at 243.8400 243.8400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 238.7600 241.3000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 238.7600 241.3000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ce9fd5a5-60cd-54cd-b6f8-09dde311503f"))
+		(pin "2" (uuid "598465b3-9f0b-5363-a840-851a93c173dd"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 238.7600 213.3600) (xy 238.7600 222.2500))
+		(stroke (width 0) (type default))
+		(uuid "50f86120-2c2c-5af6-a42c-b30ba6abb087")
+	)
+	(junction (at 238.7600 213.3600) (diameter 0) (color 0 0 0 0)
+		(uuid "65079ca0-de12-571b-ab73-639e283f90d9")
+	)
+	(wire (pts (xy 238.7600 229.8700) (xy 238.7600 237.4900))
+		(stroke (width 0) (type default))
+		(uuid "f72e9d76-8e51-5eaf-9e10-cdfebae19746")
+	)
+	(wire (pts (xy 238.7600 245.1100) (xy 238.7600 233.6800))
+		(stroke (width 0) (type default))
+		(uuid "6bce3bda-e585-5b17-af2b-ee5c6ee60938")
+	)
+	(wire (pts (xy 238.7600 233.6800) (xy 226.0600 233.6800))
+		(stroke (width 0) (type default))
+		(uuid "6adaa8e9-0db8-51c0-b8bc-4630eeb41bb3")
+	)
+	(junction (at 226.0600 233.6800) (diameter 0) (color 0 0 0 0)
+		(uuid "be3401e0-e7fb-52af-8f3d-784c569f8e26")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 271.7800 177.8000 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "698cbd10-a87a-5a4a-be61-8652b7879138")
+		(property "Reference" "R10"
+			(at 271.7800 173.9900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "47k"
+			(at 271.7800 181.6100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 271.7800 177.8000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 271.7800 177.8000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "aabd3d4c-5cef-56c8-b4d8-979f29eeac58"))
+		(pin "2" (uuid "0f79545a-c39d-5118-829a-48452c5ca7b8"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 271.7800 167.6400 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c96f25a-719f-58c6-8526-1ed65f3dded1")
+		(property "Reference" "C14"
+			(at 271.7800 162.5600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "15pF"
+			(at 271.7800 172.7200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 271.7800 167.6400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 271.7800 167.6400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "17a795be-7726-5e94-ae79-4d1819d22cdb"))
+		(pin "2" (uuid "11ab8023-4b75-5cb6-ab01-5421c77ff07d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 259.0800 157.4800 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e6a663c-edf7-5726-ba04-d55eca88bc03")
+		(property "Reference" "R14"
+			(at 259.0800 153.6700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "12k"
+			(at 259.0800 161.2900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 259.0800 157.4800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 259.0800 157.4800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "8f6d2a71-7193-544e-b669-674404f894c7"))
+		(pin "2" (uuid "f4ac560b-fd88-5b56-b497-58bf1caaf919"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DPDT_x2")
+		(at 284.4800 157.4800 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb62c8c7-895f-5213-8f73-e34a072600ac")
+		(property "Reference" "SW1"
+			(at 294.6400 154.9400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GAIN_2x_5.7x"
+			(at 294.6400 160.0200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011AQN_DPDT_Angled"
+			(at 284.4800 157.4800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 284.4800 157.4800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "4" (uuid "de4014a8-a0bb-5196-aa2f-b003637fd163"))
+		(pin "5" (uuid "3036df67-cf10-567f-aed0-9b57990f0497"))
+		(pin "6" (uuid "49e5fac6-5e37-584d-9ff1-96bf123be056"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "SW1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(no_connect (at 289.5600 154.9400)
+		(uuid "0abbce25-ae26-5c44-9022-55591c6ff6d8")
+	)
+	(wire (pts (xy 238.7600 213.3600) (xy 238.7600 157.4800))
+		(stroke (width 0) (type default))
+		(uuid "071a9c7a-aca2-55b9-9df4-9f7b2a6d9276")
+	)
+	(junction (at 238.7600 177.8000) (diameter 0) (color 0 0 0 0)
+		(uuid "7fb2d3c9-0a28-55b6-be6d-1b27c54ca74b")
+	)
+	(junction (at 238.7600 167.6400) (diameter 0) (color 0 0 0 0)
+		(uuid "ee7bc3ef-0bb4-595b-a093-e1bd31bd5686")
+	)
+	(wire (pts (xy 238.7600 177.8000) (xy 267.9700 177.8000))
+		(stroke (width 0) (type default))
+		(uuid "929a3352-637d-5d18-ac7a-68fd2033656b")
+	)
+	(wire (pts (xy 238.7600 167.6400) (xy 267.9700 167.6400))
+		(stroke (width 0) (type default))
+		(uuid "993cc321-4479-5d7c-a7d0-d680c525cac6")
+	)
+	(wire (pts (xy 238.7600 157.4800) (xy 255.2700 157.4800))
+		(stroke (width 0) (type default))
+		(uuid "16333368-5f27-58f2-abc3-b0fc18169f28")
+	)
+	(wire (pts (xy 262.8900 157.4800) (xy 279.4000 157.4800))
+		(stroke (width 0) (type default))
+		(uuid "d41d24c8-cb41-5f46-9f9a-ce6aece128ca")
+	)
+	(wire (pts (xy 275.5900 177.8000) (xy 342.9000 177.8000))
+		(stroke (width 0) (type default))
+		(uuid "0a6fee46-05e6-56d4-b880-d6ab1fa027c2")
+	)
+	(wire (pts (xy 275.5900 167.6400) (xy 342.9000 167.6400))
+		(stroke (width 0) (type default))
+		(uuid "b45b9587-a36c-5ba6-ae12-07ba93318dba")
+	)
+	(wire (pts (xy 289.5600 160.0200) (xy 342.9000 160.0200))
+		(stroke (width 0) (type default))
+		(uuid "295b4a44-6039-52d1-9745-49ddfaa48e46")
+	)
+	(wire (pts (xy 342.9000 160.0200) (xy 342.9000 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "f1dc5392-1354-5d4f-bdf4-11839567064c")
+	)
+	(junction (at 342.9000 177.8000) (diameter 0) (color 0 0 0 0)
+		(uuid "359d6cc2-b6f9-5907-ae0d-24932111336c")
+	)
+	(junction (at 342.9000 167.6400) (diameter 0) (color 0 0 0 0)
+		(uuid "dad3ec98-c96b-5a80-98d7-bf8e75304f49")
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 294.6400 203.2000 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "37b814b4-c080-58f3-a3b2-437ff33ab89b")
+		(property "Reference" "D4"
+			(at 287.0200 201.9300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1N4148W"
+			(at 287.0200 204.4700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 294.6400 203.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 203.2000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a0d0ded6-6f40-5776-87d8-8ceac051c00f"))
+		(pin "2" (uuid "e03b3557-ffb7-54de-84a9-aa1a5b0c305d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 294.6400 218.4400 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d244686a-7ebf-5b25-b2d4-3fd4bfdd6767")
+		(property "Reference" "D5"
+			(at 287.0200 217.1700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1N4148W"
+			(at 287.0200 219.7100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 294.6400 218.4400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 218.4400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "40dd7602-f33f-54dc-b6dc-773667f4df3f"))
+		(pin "2" (uuid "439352f1-8bef-53ae-a303-9b84cc35a8d0"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 294.6400 190.5000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a958e19-b748-5c54-89c4-36d9c313349e")
+		(property "Reference" "R16"
+			(at 298.4500 187.9600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 298.4500 193.0400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 294.6400 190.5000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 190.5000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "383a009c-899e-581c-a4c3-87833cded61b"))
+		(pin "2" (uuid "9cb72360-f525-5b2b-9f87-6bfeeae42575"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 294.6400 231.1400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2e279217-a8cf-5fea-9853-6803d68487a3")
+		(property "Reference" "R18"
+			(at 298.4500 228.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0k"
+			(at 298.4500 233.6800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 294.6400 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 231.1400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d6eae024-62fe-59cc-abfe-43c927143d6c"))
+		(pin "2" (uuid "36f01273-b710-5450-a4f1-419fae2feca4"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 259.0800 210.8200) (xy 294.6400 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "90773c5d-584e-58c3-a230-4d83fd2cd5c4")
+	)
+	(junction (at 294.6400 210.8200) (diameter 0) (color 0 0 0 0)
+		(uuid "d1c5716f-c605-595e-a8cd-58caae8a7059")
+	)
+	(wire (pts (xy 294.6400 210.8200) (xy 294.6400 207.0100))
+		(stroke (width 0) (type default))
+		(uuid "dba4c744-e061-5d4b-9aac-40823cee8b23")
+	)
+	(wire (pts (xy 294.6400 210.8200) (xy 294.6400 214.6300))
+		(stroke (width 0) (type default))
+		(uuid "1dea2d10-0dca-504c-9fe0-4353d87f6c27")
+	)
+	(wire (pts (xy 294.6400 194.3100) (xy 294.6400 199.3900))
+		(stroke (width 0) (type default))
+		(uuid "d5b01351-437d-5fe4-a58c-909b65a67fae")
+	)
+	(wire (pts (xy 294.6400 222.2500) (xy 294.6400 227.3300))
+		(stroke (width 0) (type default))
+		(uuid "37710a3d-0761-5a6e-b4d2-4bb31edc22fd")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 294.6400 184.1500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "214815ef-dbc8-59ac-8c01-5665a9668998")
+		(property "Reference" "#PWR030"
+			(at 294.6400 184.1500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "VCC"
+			(at 294.6400 181.6100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 294.6400 184.1500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 184.1500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "04190d6e-2af3-59e1-b718-9534d9c157aa"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 186.6900) (xy 294.6400 184.1500))
+		(stroke (width 0) (type default))
+		(uuid "d452afa1-9608-586f-a1a5-4dbea5834534")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 294.6400 237.4900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "74c33f85-fd8c-57b9-8213-de6235b53bbf")
+		(property "Reference" "#PWR031"
+			(at 294.6400 237.4900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 294.6400 240.0300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 294.6400 237.4900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 294.6400 237.4900 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "2d4fb293-d8dc-5006-a8e9-575d0366812c"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 234.9500) (xy 294.6400 237.4900))
+		(stroke (width 0) (type default))
+		(uuid "bcc05778-059b-58e0-b445-d43d0ef343dd")
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_NPN_BEC")
+		(at 320.0400 195.5800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3dc1083-f170-5869-87f6-0df49016cbbe")
+		(property "Reference" "Q3"
+			(at 326.3900 193.0400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SS8050"
+			(at 326.3900 198.1200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 320.0400 195.5800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 320.0400 195.5800 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e88991ae-a18f-5595-8c26-38746b921b23"))
+		(pin "2" (uuid "c59b6f09-852d-5e5e-a7bd-8a8977496efa"))
+		(pin "3" (uuid "74889eb7-7d41-517b-9624-1aa05c448f3d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_PNP_BEC")
+		(at 320.0400 226.0600 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f34f3c6e-312f-5e9d-b7b3-64c9896a9c87")
+		(property "Reference" "Q4"
+			(at 326.3900 223.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SS8550"
+			(at 326.3900 228.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 320.0400 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 320.0400 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "818d16c4-2c4b-5b4a-b111-4760632b967a"))
+		(pin "2" (uuid "c4fc0141-fd59-586f-a223-9c2b35af2c06"))
+		(pin "3" (uuid "041a79e4-d34d-5157-8f81-10dc536bda11"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 294.6400 195.5800) (xy 314.9600 195.5800))
+		(stroke (width 0) (type default))
+		(uuid "fd40c57a-ebf8-5fa2-a1e8-92105f62460a")
+	)
+	(junction (at 294.6400 195.5800) (diameter 0) (color 0 0 0 0)
+		(uuid "c56b0775-7d9e-5b7a-9d49-5289042d388f")
+	)
+	(wire (pts (xy 294.6400 226.0600) (xy 314.9600 226.0600))
+		(stroke (width 0) (type default))
+		(uuid "70d78ed9-b8d7-599c-97ae-78fb2cf3a749")
+	)
+	(junction (at 294.6400 226.0600) (diameter 0) (color 0 0 0 0)
+		(uuid "d8839311-c21c-5705-95f6-53c87ebb2435")
+	)
+	(wire (pts (xy 322.5800 190.5000) (xy 322.5800 186.6900))
+		(stroke (width 0) (type default))
+		(uuid "474d97b5-7812-5aeb-a0d1-892ace051ca4")
+	)
+	(label "V_PROT" (at 322.5800 186.6900 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a2af2fff-3977-5049-a00e-9df9e386d2ea")
+	)
+	(wire (pts (xy 322.5800 231.1400) (xy 322.5800 234.9500))
+		(stroke (width 0) (type default))
+		(uuid "76429309-767f-5c4d-ba4d-c7607b88773d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 322.5800 234.9500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fca64e62-9cb5-532c-b876-19c3ae293808")
+		(property "Reference" "#PWR032"
+			(at 322.5800 234.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 322.5800 237.4900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 322.5800 234.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 234.9500 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ccda9900-4e1f-57f8-9286-77c22ad1d448"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 322.5800 205.7400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94760700-caa1-5325-a115-8602ce1e84e6")
+		(property "Reference" "R20"
+			(at 326.3900 203.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "2.2R"
+			(at 326.3900 208.2800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 322.5800 205.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 205.7400 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "0f97d54d-3341-5a7c-8f20-166ea40b2b0d"))
+		(pin "2" (uuid "32df5c83-ded0-5479-8592-57d1e3e16e3a"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 322.5800 215.9000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16b51b4d-dd93-50da-a39e-eb55b030d40f")
+		(property "Reference" "R22"
+			(at 326.3900 213.3600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "2.2R"
+			(at 326.3900 218.4400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 322.5800 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 322.5800 215.9000 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "25169237-d1ff-5448-8740-dc2b84404765"))
+		(pin "2" (uuid "aa65c83b-7d07-5450-9582-3ace7a21817b"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 322.5800 200.6600) (xy 322.5800 201.9300))
+		(stroke (width 0) (type default))
+		(uuid "098fdbae-5f33-5a3c-9f41-0e47fa858568")
+	)
+	(wire (pts (xy 322.5800 209.5500) (xy 322.5800 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "4e8469ee-1b9d-59d7-b819-a76e162cba00")
+	)
+	(wire (pts (xy 322.5800 220.9800) (xy 322.5800 219.7100))
+		(stroke (width 0) (type default))
+		(uuid "36445435-9862-57eb-8169-1b11d09600b2")
+	)
+	(wire (pts (xy 322.5800 212.0900) (xy 322.5800 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "3d266f53-cc6c-5dec-92b3-28cc438e489b")
+	)
+	(junction (at 322.5800 210.8200) (diameter 0) (color 0 0 0 0)
+		(uuid "9270b8a6-fb3e-521c-971f-d92e0093989c")
+	)
+	(wire (pts (xy 322.5800 210.8200) (xy 342.9000 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "286f7bd4-fd57-5fe7-8e57-0c3234ca164d")
+	)
+	(junction (at 342.9000 210.8200) (diameter 0) (color 0 0 0 0)
+		(uuid "5c666fc3-9e0f-56eb-9ff2-90539a798d4d")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 358.1400 210.8200 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "02ed560e-aff8-5178-8499-9ce1b3973ef6")
+		(property "Reference" "C16"
+			(at 358.1400 204.4700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470uF/25V"
+			(at 358.1400 217.1700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 358.1400 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 358.1400 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "670d5db2-a07b-5194-a571-7288abe6f143"))
+		(pin "2" (uuid "f49b36b4-ec9e-5ec2-acfd-0065ce259cb8"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.9200 210.8200 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ecdeb4ae-d512-51e3-a718-ca6b58907fb5")
+		(property "Reference" "R26"
+			(at 375.9200 207.0100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1.0R"
+			(at 375.9200 214.6300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 375.9200 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 375.9200 210.8200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b6262f29-5031-55f3-b097-d1593bb0f386"))
+		(pin "2" (uuid "0e670243-42b8-53e3-a113-a056df7d2d26"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 388.6200 226.0600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b14afb62-b219-5fc0-af8a-3f205ad99dd2")
+		(property "Reference" "R24"
+			(at 392.4300 223.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 392.4300 228.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 388.6200 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 388.6200 226.0600 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "34fbf957-467d-5c83-b504-8db74ef8f557"))
+		(pin "2" (uuid "52baa14c-7dd1-5260-88b4-c73ddae9533d"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 342.9000 210.8200) (xy 354.3300 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "80377cbe-f6b1-583e-955f-4ed715df0921")
+	)
+	(wire (pts (xy 361.9500 210.8200) (xy 372.1100 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "6a2d2054-ee6b-5856-86e5-634f212bcf0e")
+	)
+	(wire (pts (xy 379.7300 210.8200) (xy 396.2400 210.8200))
+		(stroke (width 0) (type default))
+		(uuid "dacadbcb-ddc7-5fdd-9c8b-a8ce7c6ba751")
+	)
+	(wire (pts (xy 388.6200 210.8200) (xy 388.6200 222.2500))
+		(stroke (width 0) (type default))
+		(uuid "24321e48-455a-54ed-ab4e-8a4bd244c548")
+	)
+	(junction (at 388.6200 210.8200) (diameter 0) (color 0 0 0 0)
+		(uuid "50d45685-8de4-5607-a748-36f468b2d719")
+	)
+	(wire (pts (xy 388.6200 229.8700) (xy 388.6200 236.2200))
+		(stroke (width 0) (type default))
+		(uuid "68799e48-a88c-518c-afb0-145ffdce1cd8")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.6200 236.2200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6e6b1f7e-57b0-579d-bf09-8c818e3a5c1f")
+		(property "Reference" "#PWR033"
+			(at 388.6200 236.2200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 388.6200 238.7600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 388.6200 236.2200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 388.6200 236.2200 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f4a25758-915d-589d-b465-559366c10f24"))
+		(instances
+			(project "headphone_amp_v1"
+				(path "/1405be05-9941-5511-8b12-5a4643802249"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "HP_OUT_R" (at 396.2400 210.8200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "2a515f1d-d9b5-5ebb-9467-eaf4e56ec24e")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

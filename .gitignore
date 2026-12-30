@@ -1,0 +1,42 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SPICE temporary simulation outputs (keep curated plots in docs/images/)
+sim/*.raw
+sim/*.log
+sim/*.out
+sim/*.tmp
+sim/*.txt
+
+# KiCad temporary, history, and CLI check outputs
+*-backups/
+pcb/.history/
+*.kicad_prl
+*.lck
+_autosave-*
+*.bak
+fp-info-cache
+pcb/erc_report.json
+pcb/drc_report.json
+pcb/*.net
+
+# Large regenerable CAD / Blender scratch files (keep STEP, printable STLs & DXFs!)
+cad/pcb_v1.stl
+cad/dc5521_jack_v1.stl
+cad/pot_rk097_v1.stl
+cad/*_audit_v1*
+cad/*.tmp
+*.blend
+*.blend1
+*.blend2

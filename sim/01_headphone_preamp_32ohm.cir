@@ -1,0 +1,64 @@
+* Lab 1: Single-Supply 12V Op-Amp Headphone Amplifier (32-Ohm Load)
+* Analytical design targets (to be verified by real Ngspice simulation):
+*   Supply:       Vcc = 12 V, Buffered Virtual Ground Vref = 6.0 V
+*   Midband Gain: Av = 1 + Rf/Rg = 1 + 47k/10k = 5.70 V/V (15.12 dB)
+*   Input HPF:    fL_in  = 1 / (2*pi*100k*10u)   = 0.16 Hz
+*   Feedback HPF: fL_fb  = 1 / (2*pi*10k*22u)    = 0.72 Hz
+*   Output HPF:   fL_out = 1 / (2*pi*32*470u)    = 10.58 Hz (into 32 Ohm headphones)
+*   Test drive:   Vin = 120 mVpk @ 1 kHz -> Vout ~ 684 mVpk (~21.4 mApk, ~7.3 mW into 32 Ohm)
+
+* --- Behavioral Audio Op-Amp Macromodel (NE5532-class: Aol=100dB, GBW=10MHz, Imax~32mA) ---
+.subckt OPAMP_AUDIO in_p in_n vcc vee out
+Rin in_p in_n 1Meg
+G1 0 mid in_p in_n 1e-3
+Rp mid 0 100Meg
+Cp mid 0 15.915p
+Vhead_p vcc clamp_hi 2.2
+Vhead_n clamp_lo vee 2.2
+Dclamp_hi mid clamp_hi DCLAMP
+Dclamp_lo clamp_lo mid DCLAMP
+* Smooth current-limited output stage: Rout_small_signal = 20 Ohm, Ilimit = +/-32 mA
+Bout 0 out I = 0.032 * tanh((v(mid) - v(out)) / (0.032 * 20))
+.model DCLAMP D(Is=1e-14 N=1 Rs=10)
+.ends OPAMP_AUDIO
+
+* --- Power Supply (12V) & Buffered Virtual Ground (Vref = 6V) ---
+Vcc vcc 0 DC 12
+Rbias1 vcc vref_raw 10k
+Rbias2 vref_raw 0 10k
+Cbias vref_raw 0 100u
+Xbuf vref_raw vref vcc 0 vref OPAMP_AUDIO
+
+* --- Audio Input: 1 kHz, 120 mVpk Sine ---
+Vin in_sig 0 DC 0 AC 1 SIN(0 0.12 1k)
+
+* --- Input AC Coupling & DC Bias ---
+Cin in_sig in_p 10u
+Rin_bias in_p vref 100k
+
+* --- Non-Inverting Gain Stage (Av = 1 + 47k/10k = 5.7) ---
+Xamp in_p in_n vcc 0 amp_out OPAMP_AUDIO
+Rf amp_out in_n 47k
+Rg in_n rg_cap 10k
+Cg rg_cap vref 22u
+
+* --- Output AC Coupling (470 uF) + Anti-Pop Bleeder (100k) + 32-Ohm Headphone Load ---
+Cout amp_out vout 470u
+Rbleed vout 0 100k
+Rhp vout 0 32
+
+* --- Analyses ---
+.save all
+.op
+.ac dec 50 1 10Meg
+.tran 5u 6m 2m
+
+.meas ac gain_1k_mag FIND mag(v(vout)) AT=1k
+.meas ac gain_20hz_mag FIND mag(v(vout)) AT=20
+.meas ac gain_20k_mag FIND mag(v(vout)) AT=20k
+.meas tran vref_dc AVG v(vref) FROM=2m TO=6m
+.meas tran vin_pp PP v(in_sig) FROM=2m TO=6m
+.meas tran vout_pp PP v(vout) FROM=2m TO=6m
+.meas tran vout_pk MAX v(vout) FROM=2m TO=6m
+
+.end
